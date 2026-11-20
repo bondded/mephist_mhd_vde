@@ -1,0 +1,2 @@
+shot,n_muestras,frecuencia_modo_Hz,lowcut_Hz,highcut_Hz,t_inicio_ms,t_final_ms,m_C,MC02_N,MC02_seed,E_estado
+4252,404,29000.5,27000.5,31000.5,7.5,9.88,-0.8773624515533454,10000,4241,disponible

@@ -1,0 +1,81 @@
+{
+  "resultado": "OK",
+  "celdas_cientificas_AST_identicas": [
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    22,
+    24,
+    25,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "fingerprint_original": {
+    "config": {
+      "shot_vacio": 4261.0,
+      "desfase_ms": 1.93,
+      "t_inicio_ms": 7.5,
+      "t_final_ms": 10.64,
+      "frecuencia_modo_Hz": 21493.333333333336,
+      "lowcut_Hz": 19493.333333333336,
+      "highcut_Hz": 23493.333333333336,
+      "max_lag_muestras": 20.0,
+      "nperseg": 128.0,
+      "noverlap": 64.0,
+      "nperseg_fase": 96.0,
+      "aprobado": true
+    },
+    "historical": false,
+    "hashes": {
+      "notebooks/mirnov/analisis_referencia.ipynb": "203eb3c0ff5c063b47b34352bf7cdb9c4de5976dd435b4983438d9e5ee1c7f51",
+      "scripts\\mirnov.py": "1c828e9f8f6cf3ec0f7cad0f7621c4e15ab74914d75060765726654c2e44d3fd",
+      "scripts\\procesamiento_senales.py": "a083790b273b55df2b934bac13dc5019e2ea723b2df19cf083aade6cfb6efe9d",
+      "scripts\\ejecutar_campana_mirnov.py": "a18f795c912573e1a650036e42a379d41398ed7bcbf98d6427b805276f45d69d",
+      "resultados\\mirnov\\definitiva\\aprobacion_parametros.json": "3de38a4b9b1c0d4bf08c547cbae15c5ee9ceab3a2bf607e9148157b677fa9028",
+      "datos/shots/4256MD.nxs": "3d120616f00c4a00a237a8b5a2b9b633724b9bab31fd8ec8ba4af655d7e393af",
+      "datos/shots/4261MD.nxs": "9aba1046169df298c1390a7adc6caa0b6aa34dcdc4df8200e94ddac1be268a35"
+    }
+  },
+  "fingerprint_orquestacion_actual": {
+    "config": {
+      "shot_vacio": 4261.0,
+      "desfase_ms": 1.93,
+      "t_inicio_ms": 7.5,
+      "t_final_ms": 10.64,
+      "frecuencia_modo_Hz": 21493.333333333336,
+      "lowcut_Hz": 19493.333333333336,
+      "highcut_Hz": 23493.333333333336,
+      "max_lag_muestras": 20.0,
+      "nperseg": 128.0,
+      "noverlap": 64.0,
+      "nperseg_fase": 96.0,
+      "aprobado": true
+    },
+    "historical": false,
+    "hashes": {
+      "notebooks/mirnov/analisis_referencia.ipynb": "203eb3c0ff5c063b47b34352bf7cdb9c4de5976dd435b4983438d9e5ee1c7f51",
+      "scripts\\mirnov.py": "1c828e9f8f6cf3ec0f7cad0f7621c4e15ab74914d75060765726654c2e44d3fd",
+      "scripts\\procesamiento_senales.py": "a083790b273b55df2b934bac13dc5019e2ea723b2df19cf083aade6cfb6efe9d",
+      "scripts\\ejecutar_campana_mirnov.py": "d9b8f9c373c017d69ee2ce2b595e01997117f74f1f1356866a7ca69ac99c40e0",
+      "resultados\\mirnov\\definitiva\\aprobacion_parametros.json": "3de38a4b9b1c0d4bf08c547cbae15c5ee9ceab3a2bf607e9148157b677fa9028",
+      "datos/shots/4256MD.nxs": "3d120616f00c4a00a237a8b5a2b9b633724b9bab31fd8ec8ba4af655d7e393af",
+      "datos/shots/4261MD.nxs": "9aba1046169df298c1390a7adc6caa0b6aa34dcdc4df8200e94ddac1be268a35"
+    }
+  },
+  "motivo": "Sólo cambió orquestación/guardado; parámetros, entradas, plantilla y módulos científicos idénticos"
+}

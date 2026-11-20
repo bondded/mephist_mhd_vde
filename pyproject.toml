@@ -1,0 +1,26 @@
+[project]
+name = "mephist_mhd_vde"
+version = "0.1.0"
+description = "Análisis experimentales Mirnov y VDE de MEPHIST-0"
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "av==19.0.2",
+    "h5py==3.16.0",
+    "ipykernel==7.3.0",
+    "ipython",
+    "jupyter==1.1.1",
+    "jupyter-client==8.9.1",
+    "matplotlib==3.11.0",
+    "nbclient==0.11.0",
+    "nbformat==5.10.4",
+    "notebook==7.6.0",
+    "numpy==2.5.1",
+    "pandas==3.0.3",
+    "pillow==12.3.0",
+    "scipy==1.18.0",
+    "tabulate==0.10.0",
+]
+
+[tool.uv]
+package = false

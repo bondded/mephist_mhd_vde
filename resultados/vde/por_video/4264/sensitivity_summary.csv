@@ -1,0 +1,7 @@
+scope,coordinate,n,indices,MAE,RMSE,max_abs,mean_bias,start_index,end_index,main_net_change_px,alternative_net_change_px,direction_preserved,configuration,terminal_common_indices,terminal_start_index,terminal_end_index,terminal_main_net_change_px,terminal_alternative_net_change_px,terminal_direction_preserved,shot,terminal_defined,interval_evaluation_status
+all,z_opt_px,12,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",2.19841450187,3.22453018802,9.49145338925,0.491322370825,1,12,127.578610295,132.128404338,True,S1,[],NaN,NaN,NaN,NaN,NaN,4264,False,evaluated
+terminal,z_opt_px,0,[],NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,S1,[],NaN,NaN,NaN,NaN,NaN,4264,False,not_evaluable_no_terminal_definition
+all,z_opt_px,11,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]",13.0001364319,31.985765223,104.856818557,13.0001364319,1,11,90.1946173182,184.470715734,True,S2,[],NaN,NaN,NaN,NaN,NaN,4264,False,evaluated
+terminal,z_opt_px,0,[],NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,S2,[],NaN,NaN,NaN,NaN,NaN,4264,False,not_evaluable_no_terminal_definition
+all,z_opt_px,12,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",8.52232733618,16.8457232512,51.4151408759,8.52232733618,1,12,127.578610295,157.364045951,True,S3,[],NaN,NaN,NaN,NaN,NaN,4264,False,evaluated
+terminal,z_opt_px,0,[],NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,S3,[],NaN,NaN,NaN,NaN,NaN,4264,False,not_evaluable_no_terminal_definition

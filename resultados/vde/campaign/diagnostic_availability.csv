@@ -1,0 +1,365 @@
+shot,diagnostic,dataset_path,available,channels,present,structural_status,availability_definition
+4241,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4241,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,axuv,AXUV,True,"[""AXUV1"", ""AXUV10"", ""AXUV11"", ""AXUV12"", ""AXUV13"", ""AXUV14"", ""AXUV15"", ""AXUV16"", ""AXUV17"", ""AXUV18"", ""AXUV3"", ""AXUV4"", ""AXUV5"", ""AXUV6"", ""AXUV7"", ""AXUV8"", ""AXUV9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4242,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4243,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4244,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4245,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4246,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4247,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,visible_emission,spectroscopy/visible_emission,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,sxr1,spectroscopy/sxr1,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4248,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4249,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,axuv,AXUV,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4250,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4252,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4253,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4254,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4255,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4256,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,mirnov,magnetic_probes,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4257,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,mirnov,magnetic_probes,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4258,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,mirnov,magnetic_probes,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4259,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4260,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,axuv,AXUV,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4261,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,axuv,AXUV,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4262,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,axuv,AXUV,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4263,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,axuv,AXUV,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4264,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,axuv,AXUV,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4265,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4266,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment

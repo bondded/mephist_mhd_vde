@@ -1,0 +1,5 @@
+{
+  "stage": "inventory",
+  "reason": "ValueError: missing_visible_emission_diagnostic",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\dcord\\Proyectos\\Python\\mephist_mhd_vde\\vde\\campaign.py\", line 300, in run_campaign\n    if not entry['visible_emission_available']:raise ValueError('missing_visible_emission_diagnostic')\n                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: missing_visible_emission_diagnostic\n"
+}

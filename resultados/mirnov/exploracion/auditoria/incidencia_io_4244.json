@@ -1,0 +1,9 @@
+{
+  "shot": 4244,
+  "incidencia": "OSError [Errno 22] Invalid argument al guardar analisis_4244.ipynb tras A/B",
+  "estado_observado": "A.png y B.png generadas; notebook sin salidas ejecutadas; sin manifiesto de finalización",
+  "error_cientifico": false,
+  "accion": "Reintentar únicamente 4244 tras finalizar la tanda; no marcar completado hasta verificar notebook y manifiesto",
+  "resolucion": "Resuelta: reintento únicamente de 4244; notebook ejecutado, manifiesto y artefactos verificados",
+  "reintentos": 1
+}

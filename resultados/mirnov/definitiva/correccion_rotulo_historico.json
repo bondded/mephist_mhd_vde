@@ -1,0 +1,6 @@
+{
+  "archivo": "resultados\\mirnov\\definitiva\\piloto_historico_4241.ipynb",
+  "sha256_antes": "680a06795eebf9a65512e16c00831661dec3ecc95a845063d37463e1bd64ea53",
+  "sha256_despues": "5fdca2ef138a286c6c1fe4e3311e3b390ec62b94b62278fbe45124c91f9ac78c",
+  "cambio": "Solo encabezado Markdown: distingue control historico de configuracion nueva. Celdas cientificas y salidas intactas."
+}

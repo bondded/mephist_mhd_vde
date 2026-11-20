@@ -1,0 +1,103 @@
+shot,fase,estado,etapa,segundos,error,fecha_utc,ruta_notebook,ruta_manifest,configuracion_sha256,motivo_no_ejecucion
+4241,definitiva,completado_C_E4,33,35.13792889995966,,2026-11-17T22:11:03.044758+00:00,notebooks/mirnov/campana/analisis_4241.ipynb,resultados\mirnov\definitiva\4241\ejecucion.json,ad0ab74e732195e46c5cfab101c40bd7068f261e3c675e8bfb4117d2d56d9d19,
+4241,exploratoria,completado_A_B,B,13.67084519995842,,2026-11-17T21:08:43.702525+00:00,notebooks/mirnov/campana/analisis_4241.ipynb,resultados\mirnov\exploracion\4241\ejecucion.json,e66b05255193986566cd6ddcebbf3ef8be3c88f5db5a3a9cd54f4e1e04bd4a61,
+4241,piloto_historico,completado_C_E4,33,47.17834699997911,,2026-11-17T22:10:27.299976+00:00,resultados\mirnov\definitiva\piloto_historico_4241.ipynb,resultados\mirnov\definitiva\piloto_historico_4241\ejecucion.json,2d052db7767e31e7a931a2d1a6b7e5cab4ab67d76475ecdb3871d32206a21bb1,
+4242,definitiva,completado_C_E4,33,45.637869300029706,,2026-11-17T22:11:49.059142+00:00,notebooks/mirnov/campana/analisis_4242.ipynb,resultados\mirnov\definitiva\4242\ejecucion.json,db120c20156160b9de159aaeeda9d0afb502f308e62d9d23c1af4eef4782dfac,
+4242,exploratoria,completado_A_B,B,14.43846630002372,,2026-11-17T21:08:58.401454+00:00,notebooks/mirnov/campana/analisis_4242.ipynb,resultados\mirnov\exploracion\4242\ejecucion.json,b255b1a27c20bd229de4c538332084b7a86ca383b935b573a13d8cae461558dd,
+4243,definitiva,completado_C_E4,33,46.39786450000247,,2026-11-17T22:12:36.344518+00:00,notebooks/mirnov/campana/analisis_4243.ipynb,resultados\mirnov\definitiva\4243\ejecucion.json,3a8541ee72b16f3be13f48bdd6f13eaf340948a83070dac7dc6f86738009546b,
+4243,exploratoria,completado_A_B,B,14.610257900028955,,2026-11-17T21:09:13.247575+00:00,notebooks/mirnov/campana/analisis_4243.ipynb,resultados\mirnov\exploracion\4243\ejecucion.json,8d113c10138ee017f6f33bdfa634090906ea47c10fa33df9a0d77b08a694874d,
+4244,definitiva,completado_C_E4,33,41.05075530003524,,2026-11-17T22:13:17.942776+00:00,notebooks/mirnov/campana/analisis_4244.ipynb,resultados\mirnov\definitiva\4244\ejecucion.json,92a019d933a34119a4cbb90c24e192c0b968474f8a908533197da07d863cdafe,
+4244,exploratoria,completado_A_B,B,13.60369429999264,,2026-11-17T21:09:27.093460+00:00,notebooks/mirnov/campana/analisis_4244.ipynb,resultados\mirnov\exploracion\4244\ejecucion.json,c4be5a1988f434fb9af307f0c9ced82253676090e43c55264fd7b2f417eb03c0,
+4245,definitiva,completado_C_E4,33,68.83029589999933,,2026-11-17T22:14:27.001509+00:00,notebooks/mirnov/campana/analisis_4245.ipynb,resultados\mirnov\definitiva\4245\ejecucion.json,902daec5fee4c14b2c06d850eb13f7704b7819fae80e1020b7540b52abc307a6,
+4245,exploratoria,completado_A_B,B,12.718583700014278,,2026-11-17T21:09:40.078438+00:00,notebooks/mirnov/campana/analisis_4245.ipynb,resultados\mirnov\exploracion\4245\ejecucion.json,f04b7d7e5062ce38a0d6cf7eea310666f9dd88b6cc25a318c0b868876a7f42ca,
+4246,definitiva,completado_C_E4,33,26.73454249999486,,2026-11-17T22:25:30.545102+00:00,notebooks/mirnov/campana/analisis_4246.ipynb,resultados\mirnov\definitiva\4246\ejecucion.json,05cb35df87f9b50b68754b4daa59ec3d2b427d9d44898ba33012a02620238136,
+4246,exploratoria,completado_A_B,B,8.165702800033614,,2026-11-17T21:47:33.891938+00:00,notebooks/mirnov/campana/analisis_4246.ipynb,resultados\mirnov\exploracion\4246\ejecucion.json,b45f3cc8560b0025264eb49c42f0ac315a353c62495ed8717cdd25ab0b1be879,
+4247,definitiva,completado_C_E4,33,38.79936639999505,,2026-11-17T22:16:09.897181+00:00,notebooks/mirnov/campana/analisis_4247.ipynb,resultados\mirnov\definitiva\4247\ejecucion.json,720a9da0f963504ef2f9dd2ea4762ba711be227b9a5363b5607f174882e81b6a,
+4247,exploratoria,completado_A_B,B,15.34198040002957,,2026-11-17T21:10:08.949750+00:00,notebooks/mirnov/campana/analisis_4247.ipynb,resultados\mirnov\exploracion\4247\ejecucion.json,5e9db37290c120bde10a9130d59b3c958c99d7206d21b3c9782ba7645a7a94e5,
+4248,definitiva,revision_manual,16,32.75156950001838,"CellExecutionError: An error occurred while executing the following cell:
+------------------
+ETAPA_ACTUAL = 'E1'
+resultado_E1 = mirnov.analizar_coherencia_espectral_e1(
+    datos=datos_E,
+    salida=SALIDA_E,
+    referencia=referencia,
+    objetivos=objetivos,
+    nperseg=nperseg,
+    noverlap=noverlap,
+    shot=SHOT,
+    frecuencia_modo_hz=frecuencia_modo,
+    banda_hz=banda_hz,
+    t_inicio_ms=t_inicio,
+    t_fin_ms=t_final,
+    nperseg_fase=nperseg_fase,
+    limites_frecuencia_khz=(0, 50)
+)
+
+display(resultado_E1[""tabla""])
+display(Image(filename=str(SALIDA_E/'E1_coherencia.png')))
+
+------------------
+
+
+---------------------------------------------------------------------------
+ValueError                                Traceback (most recent call last)
+Cell In[11], line 2
+      1 ETAPA_ACTUAL = 'E1'
+----> 2 resultado_E1 = mirnov.analizar_coherencia_espectral_e1(
+      3     datos=datos_E,
+      4     salida=SALIDA_E,
+      5     referencia=referencia,
+
+File ~\Proyectos\Python\mephist-mirnov-validation\scripts\mirnov.py:1463, in analizar_coherencia_espectral_e1(datos, salida, referencia, nperseg, noverlap, shot, objetivos, frecuencia_modo_hz, banda_hz, t_inicio_ms, t_fin_ms, bobinas, nperseg_fase, limites_frecuencia_khz, etiquetas)
+   1442 """"""Calcula Welch/CSD y coherencia cuadrática E1 sin pasabanda.
+   1443
+   1444 Argumentos y unidades
+   (...)   1460 etiquetas: dict opcional de textos por clave; consultar inventario.
+   1461 """"""
+   1462 etiquetas = {} if etiquetas is None else etiquetas
+-> 1463 fs, n = verificar_senales_para_coherencia(
+   1464     datos, t_inicio_ms=t_inicio_ms, t_fin_ms=t_fin_ms,
+   1465     bobinas=bobinas, banda_hz=banda_hz, nperseg_fase=nperseg_fase,
+   1466 )
+   1467 opts = dict(fs=fs, window=""hann"", nperseg=nperseg, noverlap=noverlap,
+   1468             detrend=""constant"", scaling=""density"")
+   1469 xref = datos[f""d_{referencia.lower()}""]
+
+File ~\Proyectos\Python\mephist-mirnov-validation\scripts\mirnov.py:282, in verificar_senales_para_coherencia(datos, exigir_ventana, t_inicio_ms, t_fin_ms, bobinas, banda_hz, nperseg_fase)
+    280 fs = float(datos[""fs""])
+    281 if len(t) < 3 * nperseg_fase:
+--> 282     raise ValueError(""Menos de tres segmentos independientes para diagnóstico de fase"")
+    283 if not np.all(np.isfinite(t)) or not np.all(np.diff(t) > 0) or fs <= 0:
+    284     raise ValueError(""Eje temporal o fs inválidos"")
+
+ValueError: Menos de tres segmentos independientes para diagnóstico de fase",2026-11-17T22:16:42.993087+00:00,notebooks/mirnov/campana/analisis_4248.ipynb,resultados\mirnov\definitiva\4248\ejecucion.json,bf0b2b3e06bdc42592d5b1bf4c0f20f1e147a6ce2b51ad71b28524e6dc4957cb,
+4248,exploratoria,completado_A_B,B,8.903371700027492,,2026-11-17T21:47:42.963457+00:00,notebooks/mirnov/campana/analisis_4248.ipynb,resultados\mirnov\exploracion\4248\ejecucion.json,c79903e761e54f09669a1aef6ddb2919327fe46a115faae689f65f998219ad01,
+4249,definitiva,completado_C_E4,33,63.1021034999867,,2026-11-17T22:17:46.323884+00:00,notebooks/mirnov/campana/analisis_4249.ipynb,resultados\mirnov\definitiva\4249\ejecucion.json,a5900dcc694e72b439d36b9bd5128ccfe65b8a5ad445873445500e9bb99eb710,
+4249,exploratoria,completado_A_B,B,18.05180630000541,,2026-11-17T21:10:45.589201+00:00,notebooks/mirnov/campana/analisis_4249.ipynb,resultados\mirnov\exploracion\4249\ejecucion.json,1f0ed656a0d91b1c1afd4ae33c4e2fab5a37dd9b4170df2b87ad63da67a7eaeb,
+4250,exploratoria,completado_A_B,B,16.154839399969205,,2026-11-17T21:11:02.016223+00:00,notebooks/mirnov/campana/analisis_4250.ipynb,resultados\mirnov\exploracion\4250\ejecucion.json,ab1e149918952ae433caaba253d506ddc1dfd77970c7c5a2d52c2c120ea1d98a,
+4251,definitiva,completado_C_E4,33,32.042901500011794,,2026-11-17T22:26:03.069329+00:00,notebooks/mirnov/campana/analisis_4251.ipynb,resultados\mirnov\definitiva\4251\ejecucion.json,7a02b45b6c352f39c2426996db67ca1e271588d36b51219c9233411493f1902f,
+4251,exploratoria,completado_A_B,B,16.35431660001632,,2026-11-17T21:11:18.573891+00:00,notebooks/mirnov/campana/analisis_4251.ipynb,resultados\mirnov\exploracion\4251\ejecucion.json,c5f816800954563fa0b17a4810e7396c327168113af15450f4366edfb72604fe,
+4252,definitiva,completado_C_E4,33,34.08217359997798,,2026-11-17T22:19:29.573693+00:00,notebooks/mirnov/campana/analisis_4252.ipynb,resultados\mirnov\definitiva\4252\ejecucion.json,eac41ca29c85072ab9b9b270bdd6ae416386186e0b6e5b70d45db3e5ef82b73b,
+4252,exploratoria,completado_A_B,B,15.846291499969084,,2026-11-17T21:11:34.735861+00:00,notebooks/mirnov/campana/analisis_4252.ipynb,resultados\mirnov\exploracion\4252\ejecucion.json,91aa92897cc1cb3fa3091c6bd12d7daa8072f388d3e85b52effada18704a7399,
+4253,definitiva,completado_C_E4,33,37.84546350000892,,2026-11-17T22:20:07.823599+00:00,notebooks/mirnov/campana/analisis_4253.ipynb,resultados\mirnov\definitiva\4253\ejecucion.json,a4cbd8c63c48132e8024f710c7cdf0056991c830e0ec59f7f5554d6e74b3aa48,
+4253,exploratoria,completado_A_B,B,16.387346200004686,,2026-11-17T21:11:51.496442+00:00,notebooks/mirnov/campana/analisis_4253.ipynb,resultados\mirnov\exploracion\4253\ejecucion.json,cb88694bc8a07e403ecdf47c12b08a5555ed10d7319cb308af064cc092f345ae,
+4254,definitiva,completado_C_E4,33,28.61668669997016,,2026-11-17T22:26:32.099884+00:00,notebooks/mirnov/campana/analisis_4254.ipynb,resultados\mirnov\definitiva\4254\ejecucion.json,c82a2d40081d7a932b090c22b9b02ef315ed5e71e3a981d946ad6be414e6c614,
+4254,exploratoria,completado_A_B,B,9.204367199970877,,2026-11-17T21:47:52.288689+00:00,notebooks/mirnov/campana/analisis_4254.ipynb,resultados\mirnov\exploracion\4254\ejecucion.json,850a8b836d4f16a1bb44116f5c675d530d88d99fd81ad10e281c6f0fc82b2329,
+4255,definitiva,completado_C_E4,33,38.388619099976495,,2026-11-17T22:21:19.489465+00:00,notebooks/mirnov/campana/analisis_4255.ipynb,resultados\mirnov\definitiva\4255\ejecucion.json,e5a258c1a0fe660f1ad6c231bcb4a98a251b71491bd453252492a9d8288665d3,
+4255,exploratoria,completado_A_B,B,17.642813899961766,,2026-11-17T21:12:28.219951+00:00,notebooks/mirnov/campana/analisis_4255.ipynb,resultados\mirnov\exploracion\4255\ejecucion.json,1a97155b1bb70ad74f5baf7f308fe30447abd8fc834436e8fcdaff71ba009052,
+4256,definitiva,completado_C_E4,33,34.60672059998615,,2026-11-17T22:21:54.367405+00:00,notebooks/mirnov/campana/analisis_4256.ipynb,resultados\mirnov\definitiva\4256\ejecucion.json,e3d76d77f3f13a2d32bf3e9047387d98b4f7f67d5525e90a752c0ef686bee9dc,
+4256,exploratoria,completado_A_B,B,18.489150699984748,,2026-11-17T21:12:47.118531+00:00,notebooks/mirnov/campana/analisis_4256.ipynb,resultados\mirnov\exploracion\4256\ejecucion.json,ca181c5acf6675bfc3e84728027431f27681874c510f27553e408d9180851ed2,
+4257,exploratoria,no_ejecutable_A_B,inventario,,,,,,,canales Mirnov incompletos o adquisición inválida
+4258,exploratoria,no_ejecutable_A_B,inventario,,,,,,,canales Mirnov incompletos o adquisición inválida
+4259,exploratoria,no_ejecutable_A_B,inventario,,,,,,,canales Mirnov incompletos o adquisición inválida
+4260,exploratoria,no_ejecutable_A_B,inventario,,,,,,,control sin plasma
+4261,exploratoria,no_ejecutable_A_B,inventario,,,,,,,control sin plasma
+4262,definitiva,completado_C_E4,33,36.772795299999416,,2026-11-17T22:22:31.368387+00:00,notebooks/mirnov/campana/analisis_4262.ipynb,resultados\mirnov\definitiva\4262\ejecucion.json,412797dff224e556b7e2aa6e6e1669e10ffbe038acaa9dca306c789f9ea4f3ae,
+4262,exploratoria,completado_A_B,B,8.992007799970452,,2026-11-17T21:48:01.440858+00:00,notebooks/mirnov/campana/analisis_4262.ipynb,resultados\mirnov\exploracion\4262\ejecucion.json,c2f0359be45f2903b27c1d5f9ff52c8589388a1a78765f87a99b06dc2642c555,
+4263,definitiva,completado_C_E4,33,31.847735000017565,,2026-11-17T22:23:03.581038+00:00,notebooks/mirnov/campana/analisis_4263.ipynb,resultados\mirnov\definitiva\4263\ejecucion.json,8534c23870438f7c6fa88059a4b161b8ec8477371e4dfaa7b9064682d0ac4755,
+4263,exploratoria,completado_A_B,B,8.30987710005138,,2026-11-17T21:48:09.897452+00:00,notebooks/mirnov/campana/analisis_4263.ipynb,resultados\mirnov\exploracion\4263\ejecucion.json,8726c43dc1ac25432303ef0697e2b2c9af1d3f556c66e70121d566c9896d6a85,
+4264,exploratoria,completado_A_B,B,16.124630700040143,,2026-11-17T21:13:40.786327+00:00,notebooks/mirnov/campana/analisis_4264.ipynb,resultados\mirnov\exploracion\4264\ejecucion.json,1821dcf7be5a2c5ac284f0135ebe1c6fc6718be0dc91c049726d3057958df3d6,
+4265,definitiva,completado_C_E4,33,30.190305399999488,,2026-11-17T22:23:34.032348+00:00,notebooks/mirnov/campana/analisis_4265.ipynb,resultados\mirnov\definitiva\4265\ejecucion.json,6ed9f02e140471ce7b0dd4b9b13aa757cd4f94bbf70ca1c7b79f22fd5b29caa3,
+4265,exploratoria,completado_A_B,B,16.794719099998474,,2026-11-17T21:13:57.875162+00:00,notebooks/mirnov/campana/analisis_4265.ipynb,resultados\mirnov\exploracion\4265\ejecucion.json,bc624e61f251d34a921423bc7453c90978947b4f4fa4ac5381b7ace041a8f43d,
+4266,definitiva,completado_C_E4,33,32.24615029996494,,2026-11-17T22:27:05.131416+00:00,notebooks/mirnov/campana/analisis_4266.ipynb,resultados\mirnov\definitiva\4266\ejecucion.json,7b306173c13d2eb998f084acfa03c10e848e8bbe6fec93a3b7ecf4af634f319f,
+4266,exploratoria,completado_A_B,B,11.10463440004969,,2026-11-17T21:48:21.156934+00:00,notebooks/mirnov/campana/analisis_4266.ipynb,resultados\mirnov\exploracion\4266\ejecucion.json,b3d2277dba3739427e08307d0bef0cb3ee83daddf7be4483f0431346b28f689c,

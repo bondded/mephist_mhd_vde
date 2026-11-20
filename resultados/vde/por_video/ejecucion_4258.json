@@ -1,0 +1,10 @@
+{
+  "shot": 4258,
+  "notebook": "notebooks/vde/campana/analisis_4258.ipynb",
+  "ejecucion": "COMPLETADO",
+  "error": null,
+  "segundos": 4.078526300028898,
+  "comparaciones": [],
+  "estado_analisis": "not_evaluable",
+  "motivo": "ValueError: no_final_dark_reference_video_ends_with_emission"
+}

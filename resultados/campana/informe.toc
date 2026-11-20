@@ -1,0 +1,34 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{\numberline {1}Fuentes y método}{3}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Corriente y tasa óptica}{3}{subsection.1.1}%
+\contentsline {section}{\numberline {2}Resultados globales}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Cruce de significancias}{4}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Corriente máxima y tasa óptica}{4}{subsection.2.2}%
+\contentsline {section}{\numberline {3}Limitaciones y trabajo pendiente}{6}{section.3}%
+\contentsline {section}{\numberline {4}Resumen por descarga}{6}{section.4}%
+\contentsline {section}{\numberline {A1}Descarga 4241}{8}{section.appendix.1}%
+\contentsline {section}{\numberline {A2}Descarga 4242}{16}{section.appendix.2}%
+\contentsline {section}{\numberline {A3}Descarga 4243}{24}{section.appendix.3}%
+\contentsline {section}{\numberline {A4}Descarga 4244}{31}{section.appendix.4}%
+\contentsline {section}{\numberline {A5}Descarga 4245}{38}{section.appendix.5}%
+\contentsline {section}{\numberline {A6}Descarga 4246}{45}{section.appendix.6}%
+\contentsline {section}{\numberline {A7}Descarga 4247}{52}{section.appendix.7}%
+\contentsline {section}{\numberline {A8}Descarga 4248}{57}{section.appendix.8}%
+\contentsline {section}{\numberline {A9}Descarga 4249}{60}{section.appendix.9}%
+\contentsline {section}{\numberline {A10}Descarga 4250}{68}{section.appendix.10}%
+\contentsline {section}{\numberline {A11}Descarga 4251}{71}{section.appendix.11}%
+\contentsline {section}{\numberline {A12}Descarga 4252}{80}{section.appendix.12}%
+\contentsline {section}{\numberline {A13}Descarga 4253}{87}{section.appendix.13}%
+\contentsline {section}{\numberline {A14}Descarga 4254}{94}{section.appendix.14}%
+\contentsline {section}{\numberline {A15}Descarga 4255}{101}{section.appendix.15}%
+\contentsline {section}{\numberline {A16}Descarga 4256}{108}{section.appendix.16}%
+\contentsline {section}{\numberline {A17}Descarga 4257}{115}{section.appendix.17}%
+\contentsline {section}{\numberline {A18}Descarga 4258}{118}{section.appendix.18}%
+\contentsline {section}{\numberline {A19}Descarga 4259}{119}{section.appendix.19}%
+\contentsline {section}{\numberline {A20}Descarga 4260}{120}{section.appendix.20}%
+\contentsline {section}{\numberline {A21}Descarga 4261}{121}{section.appendix.21}%
+\contentsline {section}{\numberline {A22}Descarga 4262}{122}{section.appendix.22}%
+\contentsline {section}{\numberline {A23}Descarga 4263}{129}{section.appendix.23}%
+\contentsline {section}{\numberline {A24}Descarga 4264}{136}{section.appendix.24}%
+\contentsline {section}{\numberline {A25}Descarga 4265}{139}{section.appendix.25}%
+\contentsline {section}{\numberline {A26}Descarga 4266}{147}{section.appendix.26}%

@@ -1,0 +1,25 @@
+{
+  "shot": 4241,
+  "shot_vacio": 4261,
+  "origen": "NXS 4241 - 4261 (etapa C reproducida)",
+  "f0_Hz": 25000.0,
+  "banda_Hz": [
+    23000.0,
+    27000.0
+  ],
+  "ventana_ms": [
+    7.3,
+    9.5
+  ],
+  "fs_Hz": 169796.12986802688,
+  "n": 374,
+  "nperseg": 128,
+  "noverlap": 64,
+  "nperseg_fase_no_solapada": 96,
+  "B_subrogados": 1999,
+  "seed_e2": 20261114,
+  "alpha_familiar": 0.05,
+  "geometria": "angulos NOMINALES ideales MP6 0°, MP8 90°, MP1 180°, MP4 270°",
+  "mscs": "sin prefiltrado",
+  "nulo": "fases globales Fourier independientes"
+}

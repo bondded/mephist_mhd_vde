@@ -1,0 +1,20 @@
+shot,bobina,rango,frecuencia_kHz,amplitud_V,interpretacion
+4242,MP1,1,24.2571424892296,0.2944260676000352,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP1,2,20.99175792337177,0.2909616775498895,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP1,3,27.05604354567917,0.2048783880276052,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP1,4,29.38846109272048,0.1498445771156177,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP4,1,24.723625998637864,0.0220822120803242,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP4,2,20.99175792337177,0.0210904370916264,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP4,3,22.857691961004814,0.020966007220538,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP4,4,29.38846109272048,0.0186392942620701,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP4,5,27.05604354567917,0.0145398790962591,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP6,1,24.2571424892296,0.6039009484228598,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP6,2,28.921977583312216,0.3450281860854324,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP6,3,26.123076526862647,0.3399736267278989,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP6,4,22.857691961004814,0.3199219247736075,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP6,5,20.99175792337177,0.3110515662902274,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP8,1,23.790658979821337,0.1607849630323664,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP8,2,21.45824143278003,0.1266800809264331,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP8,3,28.45549407390396,0.1050112746756438,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP8,4,29.85494460212874,0.0801894151498303,máximo local descriptivo en espectro de ventana configurada; no significancia
+4242,MP8,5,25.656593017454384,0.0658688855204797,máximo local descriptivo en espectro de ventana configurada; no significancia

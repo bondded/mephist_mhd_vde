@@ -1,0 +1,21 @@
+{
+  "fuente": "diccionarios provistos",
+  "n": 374,
+  "fs_Hz": 169796.12986802688,
+  "B_subrogados": 1999,
+  "Banda_Hz": [
+    23000.0,
+    27000.0
+  ],
+  "F0_Hz": 25000.0,
+  "nperseg": 128,
+  "noverlap": 64,
+  "alpha_familia": 0.05,
+  "semillas": {
+    "original_4241": 14001,
+    "vacio_4261": 14002,
+    "corregida_4241_menos_4261": 14003
+  },
+  "criterio_nulo": "fases globales Fourier independientes por canal",
+  "desfase_max_tolerado_muestras": 0.25
+}

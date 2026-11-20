@@ -1,0 +1,4 @@
+indicator,n_shots
+different_intensity_peak_times,1
+low_or_undefined_detectable_correlation,1
+normalized_shape_mismatch,1

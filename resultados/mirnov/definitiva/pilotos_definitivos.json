@@ -1,0 +1,11 @@
+{
+  "resultado": "OK",
+  "shots": [
+    4241,
+    4242
+  ],
+  "kernel_limpio": true,
+  "maestros_filas": 26,
+  "maestro_sin_duplicados": true,
+  "originales_preservados": 110
+}

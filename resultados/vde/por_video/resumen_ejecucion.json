@@ -1,0 +1,1676 @@
+{
+  "notebooks": 22,
+  "ejecuciones": {
+    "COMPLETADO": 22
+  },
+  "analisis": {
+    "processed": 20,
+    "not_evaluable": 2
+  },
+  "resultados": [
+    {
+      "shot": 4241,
+      "notebook": "notebooks/vde/campana/analisis_4241.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 9.002009899995755,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4242,
+      "notebook": "notebooks/vde/campana/analisis_4242.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 9.103476099960972,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4244,
+      "notebook": "notebooks/vde/campana/analisis_4244.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 18.314958599978127,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4243,
+      "notebook": "notebooks/vde/campana/analisis_4243.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 18.38293750002049,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4246,
+      "notebook": "notebooks/vde/campana/analisis_4246.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 17.632116299995687,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4245,
+      "notebook": "notebooks/vde/campana/analisis_4245.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 17.708569700014777,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4248,
+      "notebook": "notebooks/vde/campana/analisis_4248.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 4.505867599975318,
+      "comparaciones": [],
+      "estado_analisis": "not_evaluable",
+      "motivo": "ValueError: missing_visible_emission_diagnostic"
+    },
+    {
+      "shot": 4249,
+      "notebook": "notebooks/vde/campana/analisis_4249.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 7.809952799987514,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4251,
+      "notebook": "notebooks/vde/campana/analisis_4251.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 7.052633600018453,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4250,
+      "notebook": "notebooks/vde/campana/analisis_4250.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 11.070771099999547,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 26,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 26,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 26,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 26,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 26,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 17400,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4253,
+      "notebook": "notebooks/vde/campana/analisis_4253.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 12.618971499963664,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 46,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 46,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 46,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 46,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 46,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 15400,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4252,
+      "notebook": "notebooks/vde/campana/analisis_4252.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 13.523442600038834,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4254,
+      "notebook": "notebooks/vde/campana/analisis_4254.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 12.958202199952211,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4255,
+      "notebook": "notebooks/vde/campana/analisis_4255.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 13.595358999969903,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4257,
+      "notebook": "notebooks/vde/campana/analisis_4257.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 11.82802570000058,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 41,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 41,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 41,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 41,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 41,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 15900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4256,
+      "notebook": "notebooks/vde/campana/analisis_4256.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 13.109525600040797,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4258,
+      "notebook": "notebooks/vde/campana/analisis_4258.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 4.078526300028898,
+      "comparaciones": [],
+      "estado_analisis": "not_evaluable",
+      "motivo": "ValueError: no_final_dark_reference_video_ends_with_emission"
+    },
+    {
+      "shot": 4262,
+      "notebook": "notebooks/vde/campana/analisis_4262.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 12.930705500009935,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4263,
+      "notebook": "notebooks/vde/campana/analisis_4263.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 13.34520139999222,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4264,
+      "notebook": "notebooks/vde/campana/analisis_4264.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 13.425336899992544,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4265,
+      "notebook": "notebooks/vde/campana/analisis_4265.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 13.334831600019243,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    },
+    {
+      "shot": 4266,
+      "notebook": "notebooks/vde/campana/analisis_4266.ipynb",
+      "ejecucion": "COMPLETADO",
+      "error": null,
+      "segundos": 12.774151999969035,
+      "comparaciones": [
+        {
+          "archivo": "centroid_light_visible_emission.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "normalized_visible_comparison.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        },
+        {
+          "archivo": "observables.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 29,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_main.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S1.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S2.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "observables_S3.csv",
+          "estado": "IDENTICO",
+          "filas": 51,
+          "columnas": 21,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "offset_scan.csv",
+          "estado": "IDENTICO",
+          "filas": 14900,
+          "columnas": 2,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.csv",
+          "estado": "IDENTICO",
+          "filas": 6,
+          "columnas": 23,
+          "diferencias": [],
+          "columnas_con_redondeo": []
+        },
+        {
+          "archivo": "sensitivity.png",
+          "estado": "IDENTICO",
+          "pixeles_diferentes": 0
+        }
+      ],
+      "estado_analisis": "processed",
+      "motivo": "nan"
+    }
+  ],
+  "comparaciones_totales": 200,
+  "comparaciones_identicas": 200,
+  "originales_comprobados": 1921,
+  "originales_intactos": true
+}

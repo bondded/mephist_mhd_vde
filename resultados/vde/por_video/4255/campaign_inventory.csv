@@ -1,0 +1,2 @@
+shot,video_count,nxs_count,video_paths,nxs_paths,video_available,nxs_available,visible_emission_available,mirnov_available,nxs_readable,mirnov_channel_count,mirnov_channels,nxs_error
+4255,1,1,"[""C:\\Users\\dcord\\Proyectos\\Python\\mephist_mhd_vde\\datos\\videos\\4255.webm""]","[""C:\\Users\\dcord\\Proyectos\\Python\\mephist_mhd_vde\\datos\\shots\\4255MD.nxs""]",True,True,True,True,True,8,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",

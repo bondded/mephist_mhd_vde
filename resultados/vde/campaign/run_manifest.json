@@ -1,0 +1,19 @@
+{
+  "policy_sha256": "f0a187e17eb663d0aac6375ea0227fa52e2c0fafad2190a2dc9984ff61d949d7",
+  "review_sha256": "59a72a6668d9b1a42f087dcc3fc8f95e34fb589b6c604b272d358b8e2f976f29",
+  "core_module_sha256": {
+    "vde/video.py": "a8dcb9d1a91ca149f09b8bb13a4f00c211d2aed2665caf7d2c29ee0848e97628",
+    "vde/preprocessing.py": "41eb54b8a6920f27812adf36bd302b1d1064079b9918c772bd38c89ac74ce17a",
+    "vde/centroid.py": "114e77c34fbc5d19512e83eec13a97facd0467053ad0934837905d01ed797c16",
+    "vde/multishot.py": "ffcc428c6ecbcfc51fffa1ff947f8fff17982aca4107562c85913295334624b8",
+    "vde/position_intensity.py": "b78802c37670e1420f6557d6ea2cca6a3bf1619d4f157615ddd6281fb5bd21d5",
+    "vde/synchronization.py": "e9d42e7f3d06936a2c6a2fdfc6b63cfc98e2737641edd89f3e18d4fb15c23a49"
+  },
+  "diagnostic_name": "emisión visible",
+  "filter_confirmed": false,
+  "orchestration_source_sha256": {
+    "campaign.py": "2fe26ff3363339cf6498edaf762b662030a8a2034c4ca9362943f9407d7cb1c3",
+    "campaign_report.py": "0b68b0077f5797e95ab9b4c9eed39294466f0e0960d1f9f947e15df52fa7e4f9",
+    "campaign_validation.py": "6adefe15175fdf4004163eebd5cd9fe4fd39f49fe563279a1f0a9ed5c3db96a1"
+  }
+}

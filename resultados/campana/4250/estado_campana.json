@@ -1,0 +1,21 @@
+{
+  "shot": 4250,
+  "frecuencia_kHz": null,
+  "fuente_sha256": "9d58864b9beacc582ef0974f85e1b6bf8da6e62af665b0c63a8f81e4b9ed6234",
+  "inicio_utc": "2026-11-19T18:27:01.344463+00:00",
+  "finalizado": true,
+  "etapas": {
+    "mirnov": {
+      "estado": "omitido",
+      "razon": "PROM EST ausente o #DIV/0! en la tabla del investigador"
+    },
+    "vde": {
+      "estado": "completado",
+      "razon": ""
+    },
+    "corriente": {
+      "estado": "completado",
+      "razon": ""
+    }
+  }
+}

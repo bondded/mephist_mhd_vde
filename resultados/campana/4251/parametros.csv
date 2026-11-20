@@ -1,0 +1,2 @@
+shot,shot_vacio,desfase_ms,max_lag_muestras,nperseg,noverlap,nperseg_fase,nperseg_espectrograma,busqueda_min_kHz,busqueda_max_kHz,grafico_f_min_kHz,grafico_f_max_kHz,acf_margen_y,t_inicio_A_ms,t_final_A_ms,frecuencia_modo_Hz,t_inicio_ms,t_final_ms,lowcut_Hz,highcut_Hz,n_muestras,seleccion,t_inicio_B_ms,t_final_B_ms,MC02_seed,E2_seed,E4_seed
+4251,4261.0,1.93,20.0,128.0,64.0,96.0,128.0,20.0,30.0,0.0,50.0,1.1,7.5,10.02,26184.33333,7.5,10.02,24184.33333,28184.33333,428,PROM_EST_investigador_2026_11_19,7.5,10.02,4241,20261114,20261115

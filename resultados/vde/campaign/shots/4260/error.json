@@ -1,0 +1,5 @@
+{
+  "stage": "inventory",
+  "reason": "ValueError: missing_video",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\dcord\\Proyectos\\Python\\mephist-vde-analysis\\vde\\campaign.py\", line 256, in run_campaign\n    if entry['video_count']!=1:raise ValueError('missing_video' if entry['video_count']==0 else 'ambiguous_video_files')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: missing_video\n"
+}

@@ -1,0 +1,1555 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{graphicx,longtable,booktabs,amsmath,float}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={MEPHIST-0: campaña combinada Mirnov y VDE}}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{0em}{3em}}
+\makeatother
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\title{MEPHIST-0: campaña combinada Mirnov y VDE}
+\author{Análisis reproducible de las descargas 4241--4266}
+\date{19 de noviembre de 2026}
+\begin{document}\maketitle\tableofcontents\clearpage
+\section{Fuentes y método}
+Las frecuencias proceden de la tabla transcrita por el investigador en el chat.
+Se conserva PROM EST sin recalcular, con banda de filtro de $\pm2$ kHz.
+STD es dispersión descriptiva de candidatos entre bobinas, no incertidumbre instrumental.
+Se conservan las ventanas Mirnov registradas, las cuatro señales, los filtros y
+las semillas de referencia. Las celdas de cada notebook ejecutan primero Mirnov y
+después VDE; una omisión o fallo Mirnov no impide evaluar la disponibilidad óptica.
+Se omite Mirnov sin PROM EST; se omite VDE sin vídeo. Vídeo disponible no garantiza
+evaluabilidad: se mantienen las revisiones de fondo, emisión visible y fase terminal.
+Se reutilizan observables ópticos aprobados en las cuatro descargas históricas,
+como hace el ejecutor VDE validado; se verifican entradas y revisiones.
+
+MC02 usa 10000 subrogados, semilla 4241 y corrección Bonferroni para los tres pares
+frente a MP6, con $\alpha=0.05$. Se considera validación de correlación si al menos
+un par supera ese control. Los p mostrados en los histogramas MC02 son crudos;
+la decisión de significancia usa el p Bonferroni de la tabla. E2 usa 1999 subrogados y semilla 20261114; se informa
+la prueba ómnibus y los p corregidos por par en banda. La coherencia significativa
+por descarga se define mediante la prueba ómnibus. E4 usa 500 simulaciones y semilla
+20261115, y conserva la interpretación de clases modales nominales. F1 sigue pendiente.
+Menos de tres segmentos independientes deja E1--E4 pendientes, sin ampliar ventanas.
+Los p son condicionales a la selección manual; no están corregidos por escoger
+frecuencias candidatas ni por múltiples descargas de toda la campaña.
+
+\subsection{Corriente y tasa óptica}
+La corriente usa el lector Rogowski existente y la corrección de mínimo del método
+de referencia, anulando muestras hasta ese mínimo. Se exportan curva y máximo en kA.
+Para VDE se ajusta $\ln z_{\mathrm{opt}}(t)=a+\gamma(t-t_0)$ mediante mínimos cuadrados
+en la ventana terminal revisada, con al menos cuatro centroides válidos y positivos.
+$\gamma$ tiene unidades ms$^{-1}$. El origen es el de $z_{\mathrm{opt}}$ de la imagen;
+no se resta un equilibrio ni se introduce una calibración física. Un valor negativo
+indica decaimiento del observable. La tasa depende del origen espacial y de la
+proyección; $R^2$ describe ajuste log-lineal, no validez física. No se amplían ventanas
+ni se fabrican tasas para casos no evaluables. La correlación de Spearman entre
+esta tasa y corriente máxima es exploratoria; no prueba causalidad y no incluye controles vacíos.
+
+
+\section{Resultados globales}
+
+Se analizaron 26 descargas. Hay 19 frecuencias seleccionadas, entre 18.765 y 34.89 kHz; media 28.413 kHz y mediana 29.34 kHz.
+
+MIRNOV: completado: 18, omitido: 7, parcial: 1.
+
+VDE: completado: 20, omitido: 4, no\_evaluable: 2.
+
+Correlación MC02 (Bonferroni): 10/19 evaluables significativas (52.6 \%); 9 no significativas; 7 omitidas o no evaluables.
+
+Coherencia E2 (ómnibus): 12/18 evaluables significativas (66.7 \%); 6 no significativas; 8 omitidas o no evaluables.
+
+\subsection{Cruce de significancias}
+
+\begin{tabular}{lrrr}
+\toprule
+Categoría & Número & Evaluables en ambas & Proporción \\
+\midrule
+Ambas significativas & 8 & 18 & 0.4444 \\
+Solo correlación & 2 & 18 & 0.1111 \\
+Solo coherencia & 4 & 18 & 0.2222 \\
+Ninguna significativa & 4 & 18 & 0.2222 \\
+\bottomrule
+\end{tabular}
+
+
+\subsection{Corriente máxima y tasa óptica}
+
+La corriente máxima más alta entre las 24 descargas de plasma con corriente evaluable es 5.4498 kA en 4246. La media de sus máximos es 2.8541 kA. Los vacíos 4260 y 4261 no se incluyen en estos estadísticos de plasma.
+
+Hay 4 tasas ópticas evaluables. Cruce con corriente: n=4, Spearman $\rho=0.4$, $p=0.75$ (exploratorio, sin interpretación causal). Permutación exacta bilateral de las tasas entre descargas.
+
+Solo cuatro descargas disponen de ventana terminal revisada. Este cruce reducido no proporciona evidencia de una asociación estadística entre tasa óptica y corriente máxima; tampoco permite descartar una relación física.
+
+De los ajustes evaluables, 4 tienen gamma positiva y 0 negativa. Estos signos describen aumento o disminución del centroide en la coordenada óptica elegida, no presencia o ausencia de una inestabilidad física.
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.72\textheight,keepaspectratio]{estadistica/frecuencias.png}\caption{Distribución de frecuencias y dispersión de candidatos}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.72\textheight,keepaspectratio]{estadistica/corriente_plasma.png}\caption{Corriente de plasma}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.72\textheight,keepaspectratio]{estadistica/gamma_vs_corriente.png}\caption{Tasa óptica y corriente máxima}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.72\textheight,keepaspectratio]{estadistica/significancia.png}\caption{Proporciones de significancia y evaluabilidad}\end{figure}
+
+\section{Limitaciones y trabajo pendiente}
+\begin{enumerate}
+\item Se necesita un algoritmo automático de candidatos de frecuencia con MP6 como referencia.
+La propuesta del investigador es tomar un máximo en MP6 y calcular su distancia a los
+máximos de las demás bobinas; entre los candidatos significativos, elegir el que presente
+menor distancia media. Esta regla queda como trabajo futuro: no se implementa ni se
+atribuye significancia estadística a un máximo ACF solo por su altura. Antes de usarla
+deben fijarse criterio de significancia, emparejamiento, tolerancias y validación.
+\item Estos resultados no permiten determinar la presencia de islas magnéticas. Una
+clase modal nominal con cuatro bobinas no constituye una reconstrucción topológica.
+La coherencia no demuestra causalidad ni actividad física de plasma por sí sola.
+\item La detección óptica de VDE no mide su tasa de crecimiento física real: depende
+de la ubicación de la cámara, la proyección y la calibración de píxeles. La tasa
+exponencial presentada corresponde al observable óptico definido, depende del origen
+de coordenadas y no identifica un eje magnético ni una tasa de inestabilidad calibrada.
+\end{enumerate}
+Otras limitaciones: selección manual posterior a inspección, ventanas cortas, dependencia
+temporal entre muestras, fondos y anotaciones revisados, saturación, compresión del vídeo,
+respuesta espectral no confirmada y sincronización por forma sin disparo independiente.
+Las omisiones no se cuentan como resultados negativos. Las proporciones tienen diferentes
+denominadores cuando MC02 y E2 no son ambos evaluables.
+\section{Resumen por descarga}
+\begin{longtable}{r r r r r r}
+\toprule Shot & f [kHz] & Ip máx [kA] & $\gamma$ [ms$^{-1}$] & MC02 & E2\\\midrule\endhead
+
+
+4241 & 25.706 & 5.2729 & 0.79414 & No & Sí\\
+
+4242 & 24.007 & 5.3024 & 0.80662 & Sí & No\\
+
+4243 & 26.14 & 5.3075 & -- & Sí & No\\
+
+4244 & 21.448 & 4.9994 & -- & No & No\\
+
+4245 & 29.867 & 5.0902 & -- & Sí & Sí\\
+
+4246 & 30.409 & 5.4498 & -- & Sí & Sí\\
+
+4247 & 28.932 & 5.1663 & -- & No & Sí\\
+
+4248 & 18.765 & 0.14033 & -- & No & --\\
+
+4249 & 30.788 & 4.4414 & 0.70701 & Sí & Sí\\
+
+4250 & -- & 2.6581 & -- & -- & --\\
+
+4251 & 26.184 & 5.3001 & 0.53536 & Sí & Sí\\
+
+4252 & 29 & 5.2232 & -- & No & Sí\\
+
+4253 & 34.843 & 0.14997 & -- & No & No\\
+
+4254 & 30.259 & 4.397 & -- & No & No\\
+
+4255 & 29.34 & 4.7445 & -- & No & Sí\\
+
+4256 & 20.587 & 0.13479 & -- & Sí & Sí\\
+
+4257 & -- & 0.13593 & -- & -- & --\\
+
+4258 & -- & 0.12979 & -- & -- & --\\
+
+4259 & -- & 3.7882 & -- & -- & --\\
+
+4260 & -- & 0.1345 & -- & -- & --\\
+
+4261 & -- & 0.13942 & -- & -- & --\\
+
+4262 & 33.287 & 0.13371 & -- & Sí & Sí\\
+
+4263 & 34.89 & 0.13691 & -- & Sí & Sí\\
+
+4264 & -- & 0.1298 & -- & -- & --\\
+
+4265 & 30.907 & 0.13366 & -- & No & No\\
+
+4266 & 34.491 & 0.13203 & -- & Sí & Sí\\
+
+\bottomrule\end{longtable}\clearpage\appendix\renewcommand{\thesection}{A\arabic{section}}\renewcommand{\theHsection}{appendix.\arabic{section}}
+
+\section{Descarga 4241}
+
+Frecuencia central: 25.70575 kHz; banda 23.70575–27.70575 kHz; ventana 7.5–9.62 ms; 360 muestras.\par
+
+Corriente máxima: 5.2729 kA; tasa óptica $\gamma=0.79414$ ms$^{-1}$; $R^2_{\log z}=0.95197$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: evaluado. \par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.40082 & 0.09999 & 0.29997 & No \\
+MP4 & 0.6519 & 0.016998 & 0.050995 & No \\
+MP8 & 0.40431 & 0.023098 & 0.069293 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.0235$. E4 nominal: $p=0.011$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.84299 & 0.024 & 0.0235\\
+
+MP4--MP6 & 0.61493 & 0.1585 & 0.5155\\
+
+MP8--MP6 & 0.80074 & 0.0075 & 0.1135\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_01.png}\caption{Descarga 4241. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_02.png}\caption{Descarga 4241. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_03.png}\caption{Descarga 4241. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_04.png}\caption{Descarga 4241. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_05.png}\caption{Descarga 4241. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_06.png}\caption{Descarga 4241. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_07.png}\caption{Descarga 4241. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_08.png}\caption{Descarga 4241. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_09.png}\caption{Descarga 4241. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_10.png}\caption{Descarga 4241. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_11.png}\caption{Descarga 4241. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_12.png}\caption{Descarga 4241. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_13.png}\caption{Descarga 4241. Tasa exponencial óptica terminal. Celda 55.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4241/figuras_notebook/figura_14.png}\caption{Descarga 4241. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4242}
+
+Frecuencia central: 24.007 kHz; banda 22.007–26.007 kHz; ventana 7.5–9.64 ms; 364 muestras.\par
+
+Corriente máxima: 5.3024 kA; tasa óptica $\gamma=0.80662$ ms$^{-1}$; $R^2_{\log z}=0.96701$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: evaluado. \par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.59653 & 0.015598 & 0.046795 & Sí \\
+MP4 & 0.5149 & 0.025597 & 0.076792 & No \\
+MP8 & 0.37029 & 0.081492 & 0.24448 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.123$. E4 nominal: $p=0.1$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.72997 & 0.042 & 0.123\\
+
+MP4--MP6 & 0.34807 & 0.3195 & 0.4935\\
+
+MP8--MP6 & 0.47458 & 0.169 & 0.264\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_01.png}\caption{Descarga 4242. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_02.png}\caption{Descarga 4242. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_03.png}\caption{Descarga 4242. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_04.png}\caption{Descarga 4242. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_05.png}\caption{Descarga 4242. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_06.png}\caption{Descarga 4242. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_07.png}\caption{Descarga 4242. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_08.png}\caption{Descarga 4242. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_09.png}\caption{Descarga 4242. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_10.png}\caption{Descarga 4242. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_11.png}\caption{Descarga 4242. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_12.png}\caption{Descarga 4242. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_13.png}\caption{Descarga 4242. Tasa exponencial óptica terminal. Celda 55.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4242/figuras_notebook/figura_14.png}\caption{Descarga 4242. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4243}
+
+Frecuencia central: 26.1405 kHz; banda 24.1405–28.1405 kHz; ventana 7.5–9.74 ms; 381 muestras.\par
+
+Corriente máxima: 5.3075 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.72579 & 0.00019998 & 0.00059994 & Sí \\
+MP4 & 0.51947 & 0.012199 & 0.036596 & Sí \\
+MP8 & 0.57759 & 0.0086991 & 0.026097 & Sí \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.056$. E4 nominal: $p=0.0155$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.82673 & 0.0035 & 0.056\\
+
+MP4--MP6 & 0.42246 & 0.2305 & 0.4355\\
+
+MP8--MP6 & 0.77242 & 0.0135 & 0.112\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_01.png}\caption{Descarga 4243. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_02.png}\caption{Descarga 4243. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_03.png}\caption{Descarga 4243. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_04.png}\caption{Descarga 4243. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_05.png}\caption{Descarga 4243. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_06.png}\caption{Descarga 4243. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_07.png}\caption{Descarga 4243. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_08.png}\caption{Descarga 4243. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_09.png}\caption{Descarga 4243. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_10.png}\caption{Descarga 4243. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_11.png}\caption{Descarga 4243. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_12.png}\caption{Descarga 4243. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4243/figuras_notebook/figura_13.png}\caption{Descarga 4243. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4244}
+
+Frecuencia central: 21.4485 kHz; banda 19.4485–23.4485 kHz; ventana 7.5–9.74 ms; 381 muestras.\par
+
+Corriente máxima: 4.9994 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.038196 & 0.42576 & 1 & No \\
+MP4 & 0.32465 & 0.10079 & 0.30237 & No \\
+MP8 & -0.0061069 & 0.51525 & 1 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.439$. E4 nominal: $p=0.388$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.22606 & 0.456 & 0.666\\
+
+MP4--MP6 & 0.49039 & 0.1645 & 0.439\\
+
+MP8--MP6 & 0.05417 & 0.878 & 0.998\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_01.png}\caption{Descarga 4244. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_02.png}\caption{Descarga 4244. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_03.png}\caption{Descarga 4244. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_04.png}\caption{Descarga 4244. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_05.png}\caption{Descarga 4244. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_06.png}\caption{Descarga 4244. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_07.png}\caption{Descarga 4244. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_08.png}\caption{Descarga 4244. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_09.png}\caption{Descarga 4244. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_10.png}\caption{Descarga 4244. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_11.png}\caption{Descarga 4244. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_12.png}\caption{Descarga 4244. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4244/figuras_notebook/figura_13.png}\caption{Descarga 4244. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4245}
+
+Frecuencia central: 29.8675 kHz; banda 27.8675–31.8675 kHz; ventana 7.5–9.73 ms; 379 muestras.\par
+
+Corriente máxima: 5.0902 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.48466 & 0.063394 & 0.19018 & No \\
+MP4 & 0.73105 & 0.0058994 & 0.017698 & Sí \\
+MP8 & 0.12045 & 0.33517 & 1 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.0155$. E4 nominal: $p=0.308$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.87229 & 0.0065 & 0.0155\\
+
+MP4--MP6 & 0.7087 & 0.0755 & 0.138\\
+
+MP8--MP6 & 0.54757 & 0.0965 & 0.573\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_01.png}\caption{Descarga 4245. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_02.png}\caption{Descarga 4245. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_03.png}\caption{Descarga 4245. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_04.png}\caption{Descarga 4245. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_05.png}\caption{Descarga 4245. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_06.png}\caption{Descarga 4245. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_07.png}\caption{Descarga 4245. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_08.png}\caption{Descarga 4245. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_09.png}\caption{Descarga 4245. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_10.png}\caption{Descarga 4245. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_11.png}\caption{Descarga 4245. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_12.png}\caption{Descarga 4245. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4245/figuras_notebook/figura_13.png}\caption{Descarga 4245. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4246}
+
+Frecuencia central: 30.409 kHz; banda 28.409–32.409 kHz; ventana 7.5–9.95 ms; 416 muestras.\par
+
+Corriente máxima: 5.4498 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.47087 & 0.054895 & 0.16468 & No \\
+MP4 & 0.74173 & 0.0021998 & 0.0065993 & Sí \\
+MP8 & 0.0018003 & 0.49535 & 1 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.0165$. E4 nominal: $p=0.3175$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.64036 & 0.058 & 0.0165\\
+
+MP4--MP6 & 0.69423 & 0.0375 & 0.046\\
+
+MP8--MP6 & 0.52553 & 0.06 & 0.5515\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_01.png}\caption{Descarga 4246. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_02.png}\caption{Descarga 4246. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_03.png}\caption{Descarga 4246. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_04.png}\caption{Descarga 4246. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_05.png}\caption{Descarga 4246. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_06.png}\caption{Descarga 4246. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_07.png}\caption{Descarga 4246. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_08.png}\caption{Descarga 4246. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_09.png}\caption{Descarga 4246. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_10.png}\caption{Descarga 4246. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_11.png}\caption{Descarga 4246. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_12.png}\caption{Descarga 4246. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4246/figuras_notebook/figura_13.png}\caption{Descarga 4246. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4247}
+
+Frecuencia central: 28.93225 kHz; banda 26.93225–30.93225 kHz; ventana 7.5–9.92 ms; 411 muestras.\par
+
+Corriente máxima: 5.1663 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+vde: omitido. No existe vídeo para la descarga\par
+
+mirnov: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No hay curva óptica procesada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.44752 & 0.021598 & 0.064794 & No \\
+MP4 & 0.26017 & 0.09659 & 0.28977 & No \\
+MP8 & 0.12801 & 0.29177 & 0.87531 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.035$. E4 nominal: $p=0.291$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.3565 & 0.164 & 0.146\\
+
+MP4--MP6 & 0.25114 & 0.232 & 0.8205\\
+
+MP8--MP6 & 0.38623 & 0.169 & 0.035\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_01.png}\caption{Descarga 4247. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_02.png}\caption{Descarga 4247. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_03.png}\caption{Descarga 4247. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_04.png}\caption{Descarga 4247. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_05.png}\caption{Descarga 4247. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_06.png}\caption{Descarga 4247. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_07.png}\caption{Descarga 4247. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_08.png}\caption{Descarga 4247. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_09.png}\caption{Descarga 4247. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4247/figuras_notebook/figura_10.png}\caption{Descarga 4247. Corriente de plasma. Celda 42.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4248}
+
+Frecuencia central: 18.7645 kHz; banda 16.7645–20.7645 kHz; ventana 7.5–9.128 ms; 277 muestras.\par
+
+Corriente máxima: 0.14033 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: parcial. C/MC02 completados; E1–E4 pendientes: menos de tres segmentos independientes\par
+
+vde: no\_evaluable. ValueError: missing\_visible\_emission\_diagnostic\par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No hay curva óptica procesada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.060589 & 0.40426 & 1 & No \\
+MP4 & 0.48634 & 0.041396 & 0.12419 & No \\
+MP8 & -0.38451 & 0.91431 & 1 & No \\
+\bottomrule
+\end{tabular}
+
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4248/figuras_notebook/figura_01.png}\caption{Descarga 4248. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4248/figuras_notebook/figura_02.png}\caption{Descarga 4248. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4248/figuras_notebook/figura_03.png}\caption{Descarga 4248. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4248/figuras_notebook/figura_04.png}\caption{Descarga 4248. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4248/figuras_notebook/figura_05.png}\caption{Descarga 4248. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4249}
+
+Frecuencia central: 30.788 kHz; banda 28.788–32.788 kHz; ventana 7.5–9.64 ms; 364 muestras.\par
+
+Corriente máxima: 4.4414 kA; tasa óptica $\gamma=0.70701$ ms$^{-1}$; $R^2_{\log z}=0.97288$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: evaluado. \par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & -0.013355 & 0.51265 & 1 & No \\
+MP4 & 0.66698 & 0.0032997 & 0.009899 & Sí \\
+MP8 & -0.14615 & 0.71753 & 1 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.0415$. E4 nominal: $p=0.9165$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.17163 & 0.5415 & 1\\
+
+MP4--MP6 & 0.70459 & 0.042 & 0.0415\\
+
+MP8--MP6 & 0.30504 & 0.329 & 0.9705\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_01.png}\caption{Descarga 4249. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_02.png}\caption{Descarga 4249. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_03.png}\caption{Descarga 4249. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_04.png}\caption{Descarga 4249. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_05.png}\caption{Descarga 4249. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_06.png}\caption{Descarga 4249. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_07.png}\caption{Descarga 4249. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_08.png}\caption{Descarga 4249. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_09.png}\caption{Descarga 4249. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_10.png}\caption{Descarga 4249. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_11.png}\caption{Descarga 4249. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_12.png}\caption{Descarga 4249. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_13.png}\caption{Descarga 4249. Tasa exponencial óptica terminal. Celda 55.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4249/figuras_notebook/figura_14.png}\caption{Descarga 4249. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4250}
+
+Corriente máxima: 2.6581 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: omitido. PROM EST ausente o \#DIV/0! en la tabla del investigador\par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4250/figuras_notebook/figura_01.png}\caption{Descarga 4250. Centroide e intensidad por fotograma. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4250/figuras_notebook/figura_02.png}\caption{Descarga 4250. Sincronización con emisión visible. Celda 12.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4250/figuras_notebook/figura_03.png}\caption{Descarga 4250. Sensibilidad metodológica y calidad. Celda 14.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4250/figuras_notebook/figura_04.png}\caption{Descarga 4250. Corriente de plasma. Celda 20.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4251}
+
+Frecuencia central: 26.184333 kHz; banda 24.184333–28.184333 kHz; ventana 7.5–10.02 ms; 428 muestras.\par
+
+Corriente máxima: 5.3001 kA; tasa óptica $\gamma=0.53536$ ms$^{-1}$; $R^2_{\log z}=0.94217$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: evaluado. \par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.82244 & 9.999e-05 & 0.00029997 & Sí \\
+MP4 & 0.24041 & 0.082892 & 0.24868 & No \\
+MP8 & 0.55416 & 0.0031997 & 0.009599 & Sí \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.001$. E4 nominal: $p=0.1795$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.9238 & 0.0005 & 0.001\\
+
+MP4--MP6 & 0.36999 & 0.1185 & 0.369\\
+
+MP8--MP6 & 0.3693 & 0.1975 & 0.7205\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_01.png}\caption{Descarga 4251. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_02.png}\caption{Descarga 4251. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_03.png}\caption{Descarga 4251. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_04.png}\caption{Descarga 4251. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_05.png}\caption{Descarga 4251. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_06.png}\caption{Descarga 4251. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_07.png}\caption{Descarga 4251. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_08.png}\caption{Descarga 4251. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_09.png}\caption{Descarga 4251. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_10.png}\caption{Descarga 4251. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_11.png}\caption{Descarga 4251. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_12.png}\caption{Descarga 4251. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_13.png}\caption{Descarga 4251. Tasa exponencial óptica terminal. Celda 55.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4251/figuras_notebook/figura_14.png}\caption{Descarga 4251. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4252}
+
+Frecuencia central: 29.0005 kHz; banda 27.0005–31.0005 kHz; ventana 7.5–9.88 ms; 404 muestras.\par
+
+Corriente máxima: 5.2232 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.2807 & 0.14029 & 0.42086 & No \\
+MP4 & 0.43346 & 0.035496 & 0.10649 & No \\
+MP8 & 0.44311 & 0.043896 & 0.13169 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.0015$. E4 nominal: $p=0.2725$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.50728 & 0.06 & 0.4235\\
+
+MP4--MP6 & 0.57591 & 0.029 & 0.1525\\
+
+MP8--MP6 & 0.65345 & 0.0145 & 0.0015\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_01.png}\caption{Descarga 4252. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_02.png}\caption{Descarga 4252. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_03.png}\caption{Descarga 4252. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_04.png}\caption{Descarga 4252. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_05.png}\caption{Descarga 4252. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_06.png}\caption{Descarga 4252. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_07.png}\caption{Descarga 4252. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_08.png}\caption{Descarga 4252. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_09.png}\caption{Descarga 4252. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_10.png}\caption{Descarga 4252. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_11.png}\caption{Descarga 4252. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_12.png}\caption{Descarga 4252. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4252/figuras_notebook/figura_13.png}\caption{Descarga 4252. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4253}
+
+Frecuencia central: 34.8435 kHz; banda 32.8435–36.8435 kHz; ventana 7.5–9.54 ms; 347 muestras.\par
+
+Corriente máxima: 0.14997 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.17779 & 0.27347 & 0.82042 & No \\
+MP4 & 0.14016 & 0.25337 & 0.76012 & No \\
+MP8 & 0.1315 & 0.33717 & 1 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.947$. E4 nominal: $p=0.015$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.12804 & 0.7245 & 0.967\\
+
+MP4--MP6 & 0.020425 & 0.9355 & 1\\
+
+MP8--MP6 & 0.014045 & 0.9705 & 0.947\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_01.png}\caption{Descarga 4253. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_02.png}\caption{Descarga 4253. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_03.png}\caption{Descarga 4253. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_04.png}\caption{Descarga 4253. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_05.png}\caption{Descarga 4253. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_06.png}\caption{Descarga 4253. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_07.png}\caption{Descarga 4253. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_08.png}\caption{Descarga 4253. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_09.png}\caption{Descarga 4253. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_10.png}\caption{Descarga 4253. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_11.png}\caption{Descarga 4253. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_12.png}\caption{Descarga 4253. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4253/figuras_notebook/figura_13.png}\caption{Descarga 4253. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4254}
+
+Frecuencia central: 30.25925 kHz; banda 28.25925–32.25925 kHz; ventana 7.5–9.8 ms; 391 muestras.\par
+
+Corriente máxima: 4.397 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.55776 & 0.029897 & 0.089691 & No \\
+MP4 & 0.12767 & 0.31127 & 0.93381 & No \\
+MP8 & 0.145 & 0.30787 & 0.92361 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.0745$. E4 nominal: $p=0.2335$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.60366 & 0.1275 & 0.0745\\
+
+MP4--MP6 & 0.12696 & 0.6755 & 0.9885\\
+
+MP8--MP6 & 0.34506 & 0.386 & 0.364\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_01.png}\caption{Descarga 4254. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_02.png}\caption{Descarga 4254. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_03.png}\caption{Descarga 4254. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_04.png}\caption{Descarga 4254. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_05.png}\caption{Descarga 4254. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_06.png}\caption{Descarga 4254. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_07.png}\caption{Descarga 4254. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_08.png}\caption{Descarga 4254. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_09.png}\caption{Descarga 4254. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_10.png}\caption{Descarga 4254. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_11.png}\caption{Descarga 4254. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_12.png}\caption{Descarga 4254. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4254/figuras_notebook/figura_13.png}\caption{Descarga 4254. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4255}
+
+Frecuencia central: 29.3405 kHz; banda 27.3405–31.3405 kHz; ventana 7.5–9.9 ms; 408 muestras.\par
+
+Corriente máxima: 4.7445 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.29407 & 0.12099 & 0.36296 & No \\
+MP4 & 0.31883 & 0.13719 & 0.41156 & No \\
+MP8 & 0.035518 & 0.45425 & 1 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.023$. E4 nominal: $p=0.3075$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.78861 & 0.003 & 0.023\\
+
+MP4--MP6 & 0.34073 & 0.365 & 0.868\\
+
+MP8--MP6 & 0.056291 & 0.8365 & 0.9105\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_01.png}\caption{Descarga 4255. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_02.png}\caption{Descarga 4255. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_03.png}\caption{Descarga 4255. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_04.png}\caption{Descarga 4255. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_05.png}\caption{Descarga 4255. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_06.png}\caption{Descarga 4255. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_07.png}\caption{Descarga 4255. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_08.png}\caption{Descarga 4255. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_09.png}\caption{Descarga 4255. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_10.png}\caption{Descarga 4255. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_11.png}\caption{Descarga 4255. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_12.png}\caption{Descarga 4255. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4255/figuras_notebook/figura_13.png}\caption{Descarga 4255. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4256}
+
+Frecuencia central: 20.5865 kHz; banda 18.5865–22.5865 kHz; ventana 7.5–10.64 ms; 533 muestras.\par
+
+Corriente máxima: 0.13479 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.60244 & 0.0033997 & 0.010199 & Sí \\
+MP4 & -0.57228 & 0.9997 & 1 & No \\
+MP8 & 0.25419 & 0.14769 & 0.44306 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.0005$. E4 nominal: $p=0.862$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.70752 & 0.011 & 0.0005\\
+
+MP4--MP6 & 0.39897 & 0.0515 & 0.459\\
+
+MP8--MP6 & 0.74105 & 0.001 & 0.002\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_01.png}\caption{Descarga 4256. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_02.png}\caption{Descarga 4256. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_03.png}\caption{Descarga 4256. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_04.png}\caption{Descarga 4256. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_05.png}\caption{Descarga 4256. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_06.png}\caption{Descarga 4256. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_07.png}\caption{Descarga 4256. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_08.png}\caption{Descarga 4256. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_09.png}\caption{Descarga 4256. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_10.png}\caption{Descarga 4256. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_11.png}\caption{Descarga 4256. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_12.png}\caption{Descarga 4256. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4256/figuras_notebook/figura_13.png}\caption{Descarga 4256. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4257}
+
+Corriente máxima: 0.13593 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: omitido. PROM EST ausente o \#DIV/0! en la tabla del investigador\par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4257/figuras_notebook/figura_01.png}\caption{Descarga 4257. Centroide e intensidad por fotograma. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4257/figuras_notebook/figura_02.png}\caption{Descarga 4257. Sincronización con emisión visible. Celda 12.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4257/figuras_notebook/figura_03.png}\caption{Descarga 4257. Sensibilidad metodológica y calidad. Celda 14.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4257/figuras_notebook/figura_04.png}\caption{Descarga 4257. Corriente de plasma. Celda 20.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4258}
+
+Corriente máxima: 0.12979 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: omitido. PROM EST ausente o \#DIV/0! en la tabla del investigador\par
+
+vde: no\_evaluable. ValueError: no\_final\_dark\_reference\_video\_ends\_with\_emission\par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No hay curva óptica procesada\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4258/figuras_notebook/figura_01.png}\caption{Descarga 4258. Corriente de plasma. Celda 20.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4259}
+
+Corriente máxima: 3.7882 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: omitido. PROM EST ausente o \#DIV/0! en la tabla del investigador\par
+
+vde: omitido. No existe vídeo para la descarga\par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No hay curva óptica procesada\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4259/figuras_notebook/figura_01.png}\caption{Descarga 4259. Corriente de plasma. Celda 5.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4260}
+
+Corriente máxima: 0.1345 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: omitido. PROM EST ausente o \#DIV/0! en la tabla del investigador\par
+
+vde: omitido. No existe vídeo para la descarga\par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No hay curva óptica procesada\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4260/figuras_notebook/figura_01.png}\caption{Descarga 4260. Corriente de plasma. Celda 5.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4261}
+
+Corriente máxima: 0.13942 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: omitido. PROM EST ausente o \#DIV/0! en la tabla del investigador\par
+
+vde: omitido. No existe vídeo para la descarga\par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No hay curva óptica procesada\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4261/figuras_notebook/figura_01.png}\caption{Descarga 4261. Corriente de plasma. Celda 5.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4262}
+
+Frecuencia central: 33.287 kHz; banda 31.287–35.287 kHz; ventana 7.5–10.17 ms; 454 muestras.\par
+
+Corriente máxima: 0.13371 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.61831 & 0.00049995 & 0.0014999 & Sí \\
+MP4 & 0.52398 & 0.0060994 & 0.018298 & Sí \\
+MP8 & 0.53092 & 0.0023998 & 0.0071993 & Sí \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.005$. E4 nominal: $p=0.0645$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.46104 & 0.0405 & 0.005\\
+
+MP4--MP6 & 0.38991 & 0.134 & 0.498\\
+
+MP8--MP6 & 0.47265 & 0.0305 & 0.1495\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_01.png}\caption{Descarga 4262. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_02.png}\caption{Descarga 4262. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_03.png}\caption{Descarga 4262. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_04.png}\caption{Descarga 4262. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_05.png}\caption{Descarga 4262. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_06.png}\caption{Descarga 4262. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_07.png}\caption{Descarga 4262. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_08.png}\caption{Descarga 4262. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_09.png}\caption{Descarga 4262. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_10.png}\caption{Descarga 4262. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_11.png}\caption{Descarga 4262. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_12.png}\caption{Descarga 4262. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4262/figuras_notebook/figura_13.png}\caption{Descarga 4262. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4263}
+
+Frecuencia central: 34.89 kHz; banda 32.89–36.89 kHz; ventana 7.5–10.08 ms; 438 muestras.\par
+
+Corriente máxima: 0.13691 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.76457 & 0.00039996 & 0.0011999 & Sí \\
+MP4 & 0.23915 & 0.17538 & 0.52615 & No \\
+MP8 & -0.26923 & 0.82062 & 1 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.0065$. E4 nominal: $p=0.4105$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.52535 & 0.0725 & 0.0065\\
+
+MP4--MP6 & 0.10659 & 0.716 & 0.9795\\
+
+MP8--MP6 & 0.68392 & 0.0345 & 0.0075\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_01.png}\caption{Descarga 4263. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_02.png}\caption{Descarga 4263. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_03.png}\caption{Descarga 4263. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_04.png}\caption{Descarga 4263. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_05.png}\caption{Descarga 4263. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_06.png}\caption{Descarga 4263. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_07.png}\caption{Descarga 4263. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_08.png}\caption{Descarga 4263. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_09.png}\caption{Descarga 4263. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_10.png}\caption{Descarga 4263. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_11.png}\caption{Descarga 4263. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_12.png}\caption{Descarga 4263. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4263/figuras_notebook/figura_13.png}\caption{Descarga 4263. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4264}
+
+Corriente máxima: 0.1298 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: omitido. PROM EST ausente o \#DIV/0! en la tabla del investigador\par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4264/figuras_notebook/figura_01.png}\caption{Descarga 4264. Centroide e intensidad por fotograma. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4264/figuras_notebook/figura_02.png}\caption{Descarga 4264. Sincronización con emisión visible. Celda 12.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4264/figuras_notebook/figura_03.png}\caption{Descarga 4264. Sensibilidad metodológica y calidad. Celda 14.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4264/figuras_notebook/figura_04.png}\caption{Descarga 4264. Corriente de plasma. Celda 20.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4265}
+
+Frecuencia central: 30.906667 kHz; banda 28.906667–32.906667 kHz; ventana 7.5–9.29 ms; 304 muestras.\par
+
+Corriente máxima: 0.13366 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.12788 & 0.32187 & 0.9656 & No \\
+MP4 & 0.070294 & 0.40746 & 1 & No \\
+MP8 & 0.1464 & 0.34477 & 1 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.0795$. E4 nominal: $p=0.846$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.58695 & 0.2295 & 0.789\\
+
+MP4--MP6 & 0.15612 & 0.6905 & 0.0795\\
+
+MP8--MP6 & 0.45434 & 0.3235 & 0.9375\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_01.png}\caption{Descarga 4265. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_02.png}\caption{Descarga 4265. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_03.png}\caption{Descarga 4265. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_04.png}\caption{Descarga 4265. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_05.png}\caption{Descarga 4265. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_06.png}\caption{Descarga 4265. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_07.png}\caption{Descarga 4265. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_08.png}\caption{Descarga 4265. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_09.png}\caption{Descarga 4265. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_10.png}\caption{Descarga 4265. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_11.png}\caption{Descarga 4265. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_12.png}\caption{Descarga 4265. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4265/figuras_notebook/figura_13.png}\caption{Descarga 4265. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\section{Descarga 4266}
+
+Frecuencia central: 34.491 kHz; banda 32.491–36.491 kHz; ventana 7.5–10.14 ms; 449 muestras.\par
+
+Corriente máxima: 0.13203 kA; tasa óptica $\gamma=--$ ms$^{-1}$; $R^2_{\log z}=--$.
+
+mirnov: completado. \par
+
+vde: completado. \par
+
+corriente: completado. \par
+
+Gamma: no\_evaluable. No existe ventana terminal previamente revisada\par
+
+\subsection*{Monte Carlo: contrastes por par frente a MP6}
+
+\begin{tabular}{lrrrl}
+\toprule
+Bobina & r observado & p crudo & p Bonferroni & Significativo \\
+\midrule
+MP1 & 0.82917 & 9.999e-05 & 0.00029997 & Sí \\
+MP4 & 0.47166 & 0.013899 & 0.041696 & Sí \\
+MP8 & 0.33127 & 0.083592 & 0.25077 & No \\
+\bottomrule
+\end{tabular}
+
+
+Coherencia E2: $p_{\mathrm{omnibus}}=0.001$. E4 nominal: $p=0.104$.
+
+\begin{tabular}{lrrr}\toprule Par & MSC en bin & p local & p FWER banda\\\midrule
+
+MP1--MP6 & 0.88855 & 0.001 & 0.001\\
+
+MP4--MP6 & 0.6229 & 0.0135 & 0.115\\
+
+MP8--MP6 & 0.60038 & 0.011 & 0.1425\\
+
+\bottomrule\end{tabular}\par
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_01.png}\caption{Descarga 4266. Autocorrelación y espectro. Celda 5.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_02.png}\caption{Descarga 4266. Espectros y espectrogramas. Celda 7.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_03.png}\caption{Descarga 4266. Correlación cruzada y estimación del modo m. Celda 10.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_04.png}\caption{Descarga 4266. Validación estadística correlación. Celda 13.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_05.png}\caption{Descarga 4266. Coherencia MSC y CSD. Celda 19.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_06.png}\caption{Descarga 4266. Significancia frente a distribución nula. Celda 23.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_07.png}\caption{Descarga 4266. CSD frente a retardos. Celda 25.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_08.png}\caption{Descarga 4266. Estructura modal desde coherencia. Celda 27.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_09.png}\caption{Descarga 4266. Comparación entre coherencia y correlación. Celda 32.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_10.png}\caption{Descarga 4266. Centroide e intensidad por fotograma. Celda 47.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_11.png}\caption{Descarga 4266. Sincronización con emisión visible. Celda 49.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_12.png}\caption{Descarga 4266. Sensibilidad metodológica y calidad. Celda 51.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth,height=.78\textheight,keepaspectratio]{4266/figuras_notebook/figura_13.png}\caption{Descarga 4266. Corriente de plasma. Celda 57.}\end{figure}
+
+\clearpage
+
+\end{document}

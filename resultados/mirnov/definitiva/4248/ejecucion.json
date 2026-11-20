@@ -1,0 +1,47 @@
+{
+  "shot": 4248,
+  "fase": "definitiva",
+  "estado": "revision_manual",
+  "etapa": "16",
+  "segundos": 32.75156950001838,
+  "error": "CellExecutionError: An error occurred while executing the following cell:\n------------------\nETAPA_ACTUAL = 'E1'\nresultado_E1 = mirnov.analizar_coherencia_espectral_e1(\n    datos=datos_E,\n    salida=SALIDA_E,\n    referencia=referencia,\n    objetivos=objetivos,\n    nperseg=nperseg,\n    noverlap=noverlap,\n    shot=SHOT,\n    frecuencia_modo_hz=frecuencia_modo,\n    banda_hz=banda_hz,\n    t_inicio_ms=t_inicio,\n    t_fin_ms=t_final,\n    nperseg_fase=nperseg_fase,\n    limites_frecuencia_khz=(0, 50)\n)\n\ndisplay(resultado_E1[\"tabla\"])\ndisplay(Image(filename=str(SALIDA_E/'E1_coherencia.png')))\n\n------------------\n\n\n\u001b[31m---------------------------------------------------------------------------\u001b[39m\n\u001b[31mValueError\u001b[39m                                Traceback (most recent call last)\n\u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[11]\u001b[39m\u001b[32m, line 2\u001b[39m\n\u001b[32m      1\u001b[39m ETAPA_ACTUAL = \u001b[33m'E1'\u001b[39m\n\u001b[32m----> \u001b[39m\u001b[32m2\u001b[39m resultado_E1 = mirnov.analizar_coherencia_espectral_e1(\n\u001b[32m      3\u001b[39m     datos=datos_E,\n\u001b[32m      4\u001b[39m     salida=SALIDA_E,\n\u001b[32m      5\u001b[39m     referencia=referencia,\n\n\u001b[36mFile \u001b[39m\u001b[32m~\\Proyectos\\Python\\mephist-mirnov-validation\\scripts\\mirnov.py:1463\u001b[39m, in \u001b[36manalizar_coherencia_espectral_e1\u001b[39m\u001b[34m(datos, salida, referencia, nperseg, noverlap, shot, objetivos, frecuencia_modo_hz, banda_hz, t_inicio_ms, t_fin_ms, bobinas, nperseg_fase, limites_frecuencia_khz, etiquetas)\u001b[39m\n\u001b[32m   1442\u001b[39m \u001b[38;5;250m\u001b[39m\u001b[33;03m\"\"\"Calcula Welch/CSD y coherencia cuadrática E1 sin pasabanda.\u001b[39;00m\n\u001b[32m   1443\u001b[39m \n\u001b[32m   1444\u001b[39m \u001b[33;03mArgumentos y unidades\u001b[39;00m\n\u001b[32m   (...)\u001b[39m\u001b[32m   1460\u001b[39m \u001b[33;03metiquetas: dict opcional de textos por clave; consultar inventario.\u001b[39;00m\n\u001b[32m   1461\u001b[39m \u001b[33;03m\"\"\"\u001b[39;00m\n\u001b[32m   1462\u001b[39m etiquetas = {} \u001b[38;5;28;01mif\u001b[39;00m etiquetas \u001b[38;5;129;01mis\u001b[39;00m \u001b[38;5;28;01mNone\u001b[39;00m \u001b[38;5;28;01melse\u001b[39;00m etiquetas\n\u001b[32m-> \u001b[39m\u001b[32m1463\u001b[39m fs, n = \u001b[30;43mverificar_senales_para_coherencia\u001b[39;49m\u001b[30;43m(\u001b[39;49m\n\u001b[32m   1464\u001b[39m \u001b[30;43m    \u001b[39;49m\u001b[30;43mdatos\u001b[39;49m\u001b[30;43m,\u001b[39;49m\u001b[30;43m \u001b[39;49m\u001b[30;43mt_inicio_ms\u001b[39;49m\u001b[30;43m=\u001b[39;49m\u001b[30;43mt_inicio_ms\u001b[39;49m\u001b[30;43m,\u001b[39;49m\u001b[30;43m \u001b[39;49m\u001b[30;43mt_fin_ms\u001b[39;49m\u001b[30;43m=\u001b[39;49m\u001b[30;43mt_fin_ms\u001b[39;49m\u001b[30;43m,\u001b[39;49m\n\u001b[32m   1465\u001b[39m \u001b[30;43m    \u001b[39;49m\u001b[30;43mbobinas\u001b[39;49m\u001b[30;43m=\u001b[39;49m\u001b[30;43mbobinas\u001b[39;49m\u001b[30;43m,\u001b[39;49m\u001b[30;43m \u001b[39;49m\u001b[30;43mbanda_hz\u001b[39;49m\u001b[30;43m=\u001b[39;49m\u001b[30;43mbanda_hz\u001b[39;49m\u001b[30;43m,\u001b[39;49m\u001b[30;43m \u001b[39;49m\u001b[30;43mnperseg_fase\u001b[39;49m\u001b[30;43m=\u001b[39;49m\u001b[30;43mnperseg_fase\u001b[39;49m\u001b[30;43m,\u001b[39;49m\n\u001b[32m   1466\u001b[39m \u001b[30;43m\u001b[39;49m\u001b[30;43m)\u001b[39;49m\n\u001b[32m   1467\u001b[39m opts = \u001b[38;5;28mdict\u001b[39m(fs=fs, window=\u001b[33m\"\u001b[39m\u001b[33mhann\u001b[39m\u001b[33m\"\u001b[39m, nperseg=nperseg, noverlap=noverlap,\n\u001b[32m   1468\u001b[39m             detrend=\u001b[33m\"\u001b[39m\u001b[33mconstant\u001b[39m\u001b[33m\"\u001b[39m, scaling=\u001b[33m\"\u001b[39m\u001b[33mdensity\u001b[39m\u001b[33m\"\u001b[39m)\n\u001b[32m   1469\u001b[39m xref = datos[\u001b[33mf\u001b[39m\u001b[33m\"\u001b[39m\u001b[33md_\u001b[39m\u001b[38;5;132;01m{\u001b[39;00mreferencia.lower()\u001b[38;5;132;01m}\u001b[39;00m\u001b[33m\"\u001b[39m]\n\n\u001b[36mFile \u001b[39m\u001b[32m~\\Proyectos\\Python\\mephist-mirnov-validation\\scripts\\mirnov.py:282\u001b[39m, in \u001b[36mverificar_senales_para_coherencia\u001b[39m\u001b[34m(datos, exigir_ventana, t_inicio_ms, t_fin_ms, bobinas, banda_hz, nperseg_fase)\u001b[39m\n\u001b[32m    280\u001b[39m fs = \u001b[38;5;28mfloat\u001b[39m(datos[\u001b[33m\"\u001b[39m\u001b[33mfs\u001b[39m\u001b[33m\"\u001b[39m])\n\u001b[32m    281\u001b[39m \u001b[38;5;28;01mif\u001b[39;00m \u001b[38;5;28mlen\u001b[39m(t) < \u001b[32m3\u001b[39m * nperseg_fase:\n\u001b[32m--> \u001b[39m\u001b[32m282\u001b[39m     \u001b[38;5;28;01mraise\u001b[39;00m \u001b[38;5;167;01mValueError\u001b[39;00m(\u001b[33m\"\u001b[39m\u001b[33mMenos de tres segmentos independientes para diagnóstico de fase\u001b[39m\u001b[33m\"\u001b[39m)\n\u001b[32m    283\u001b[39m \u001b[38;5;28;01mif\u001b[39;00m \u001b[38;5;129;01mnot\u001b[39;00m np.all(np.isfinite(t)) \u001b[38;5;129;01mor\u001b[39;00m \u001b[38;5;129;01mnot\u001b[39;00m np.all(np.diff(t) > \u001b[32m0\u001b[39m) \u001b[38;5;129;01mor\u001b[39;00m fs <= \u001b[32m0\u001b[39m:\n\u001b[32m    284\u001b[39m     \u001b[38;5;28;01mraise\u001b[39;00m \u001b[38;5;167;01mValueError\u001b[39;00m(\u001b[33m\"\u001b[39m\u001b[33mEje temporal o fs inválidos\u001b[39m\u001b[33m\"\u001b[39m)\n\n\u001b[31mValueError\u001b[39m: Menos de tres segmentos independientes para diagnóstico de fase\n",
+  "fecha_utc": "2026-11-17T22:16:42.993087+00:00",
+  "fingerprint": {
+    "config": {
+      "shot_vacio": 4261.0,
+      "desfase_ms": 1.93,
+      "t_inicio_ms": 7.5,
+      "t_final_ms": 9.128,
+      "frecuencia_modo_Hz": 30350.000000000004,
+      "lowcut_Hz": 28350.000000000004,
+      "highcut_Hz": 32350.000000000004,
+      "max_lag_muestras": 20.0,
+      "nperseg": 128.0,
+      "noverlap": 64.0,
+      "nperseg_fase": 96.0,
+      "aprobado": true
+    },
+    "historical": false,
+    "hashes": {
+      "notebooks/mirnov/analisis_referencia.ipynb": "203eb3c0ff5c063b47b34352bf7cdb9c4de5976dd435b4983438d9e5ee1c7f51",
+      "scripts\\mirnov.py": "1c828e9f8f6cf3ec0f7cad0f7621c4e15ab74914d75060765726654c2e44d3fd",
+      "scripts\\procesamiento_senales.py": "a083790b273b55df2b934bac13dc5019e2ea723b2df19cf083aade6cfb6efe9d",
+      "scripts\\ejecutar_campana_mirnov.py": "a18f795c912573e1a650036e42a379d41398ed7bcbf98d6427b805276f45d69d",
+      "resultados\\mirnov\\definitiva\\aprobacion_parametros.json": "3de38a4b9b1c0d4bf08c547cbae15c5ee9ceab3a2bf607e9148157b677fa9028",
+      "datos/shots/4248MD.nxs": "bd92f1f2312f8c2605db1c2b66ea0b5eb51bc0d92d06a782f49180743df8e3e1",
+      "datos/shots/4261MD.nxs": "9aba1046169df298c1390a7adc6caa0b6aa34dcdc4df8200e94ddac1be268a35"
+    }
+  },
+  "commit_ejecucion": "5611fbdf329c3af027021ec76ef58612df12be38",
+  "F1_estado": "pendiente_compatibilidad_fisica",
+  "archivos": {
+    "notebooks/mirnov/campana/analisis_4248.ipynb": "ada48dc0ccaec64f61c10be14a812b24cff05f8cd4b4f399eba6b3f2cfa3a1ca",
+    "resultados\\mirnov\\definitiva\\4248\\C_senales_y_correlaciones.npz": "d4a3ab497d7fc745acbfb3ddb393eb17472aad53660b613834ece1f239866839",
+    "resultados\\mirnov\\definitiva\\4248\\MC02_distribuciones_nulas.npz": "82d464def5f73b6751cd1f854b62825cfecc79d11bb8195459b3eaf2a5d62ea0",
+    "resultados\\mirnov\\definitiva\\4248\\parcial_C_MC02.csv": "c97fa788cfa8c9d65f5c4390c76901f19647f1e07ef4bd73b8387c0f60a96bbe",
+    "resultados\\mirnov\\definitiva\\4248\\figuras\\C_1.pdf": "cefec11c86880c0b3c42c2d68a88492fcbdb01f8111186b4892e6ec489c6aa1e",
+    "resultados\\mirnov\\definitiva\\4248\\figuras\\C_1.png": "a13fdb7a67199fac9a38c7ac12a1c97517ba0882549de9c3c8f1a096dd909425",
+    "resultados\\mirnov\\definitiva\\4248\\figuras\\MC02_1.pdf": "08f41da7e02aa99c48e600a124feb92d80ec465f696c3a565e9d68da846e289f",
+    "resultados\\mirnov\\definitiva\\4248\\figuras\\MC02_1.png": "057be4a6cfb9723b6a15680c52d1e9e50a08d422aca603f31c738a9d93d4a70d"
+  }
+}

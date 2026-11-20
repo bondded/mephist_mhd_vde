@@ -1,0 +1,10 @@
+{
+  "shot": 4248,
+  "notebook": "notebooks/vde/campana/analisis_4248.ipynb",
+  "ejecucion": "COMPLETADO",
+  "error": null,
+  "segundos": 4.505867599975318,
+  "comparaciones": [],
+  "estado_analisis": "not_evaluable",
+  "motivo": "ValueError: missing_visible_emission_diagnostic"
+}

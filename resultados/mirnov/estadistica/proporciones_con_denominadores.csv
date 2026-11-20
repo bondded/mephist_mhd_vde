@@ -1,0 +1,4 @@
+criterio,n_significativas,n_resultados_disponibles,n_aprobadas,n_sin_resultado,proporcion
+MC02 (≥1 par Bonferroni),9,19,19,0,0.47368421052631576
+E2 (ómnibus pares×banda),9,18,19,1,0.5
+E4 (patrón nominal),2,18,19,1,0.1111111111111111

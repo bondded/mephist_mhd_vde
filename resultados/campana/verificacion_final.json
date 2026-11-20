@@ -1,0 +1,170 @@
+{
+  "resultado": "OK",
+  "notebooks_descargas": 26,
+  "notebook_estadistico_ejecutado": true,
+  "figuras_descargas": 256,
+  "figuras_estadisticas": 4,
+  "fuente_sha256": "9d58864b9beacc582ef0974f85e1b6bf8da6e62af665b0c63a8f81e4b9ed6234",
+  "descargas": [
+    {
+      "shot": 4241,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 14
+    },
+    {
+      "shot": 4242,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 14
+    },
+    {
+      "shot": 4243,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4244,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4245,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4246,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4247,
+      "mirnov": "completado",
+      "vde": "omitido",
+      "figuras": 10
+    },
+    {
+      "shot": 4248,
+      "mirnov": "parcial",
+      "vde": "no_evaluable",
+      "figuras": 5
+    },
+    {
+      "shot": 4249,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 14
+    },
+    {
+      "shot": 4250,
+      "mirnov": "omitido",
+      "vde": "completado",
+      "figuras": 4
+    },
+    {
+      "shot": 4251,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 14
+    },
+    {
+      "shot": 4252,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4253,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4254,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4255,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4256,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4257,
+      "mirnov": "omitido",
+      "vde": "completado",
+      "figuras": 4
+    },
+    {
+      "shot": 4258,
+      "mirnov": "omitido",
+      "vde": "no_evaluable",
+      "figuras": 1
+    },
+    {
+      "shot": 4259,
+      "mirnov": "omitido",
+      "vde": "omitido",
+      "figuras": 1
+    },
+    {
+      "shot": 4260,
+      "mirnov": "omitido",
+      "vde": "omitido",
+      "figuras": 1
+    },
+    {
+      "shot": 4261,
+      "mirnov": "omitido",
+      "vde": "omitido",
+      "figuras": 1
+    },
+    {
+      "shot": 4262,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4263,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4264,
+      "mirnov": "omitido",
+      "vde": "completado",
+      "figuras": 4
+    },
+    {
+      "shot": 4265,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    },
+    {
+      "shot": 4266,
+      "mirnov": "completado",
+      "vde": "completado",
+      "figuras": 13
+    }
+  ],
+  "informe_pdf_sha256": "b8373196aaf1def5365e8dded455372f7cb42bfb12f5b30857a1eacc5b6d4225",
+  "informe_tex_sha256": "5d5ba9c67aef2f7b526bdbf372555177c7de5476cdfcc151834cba2250650816",
+  "pdf_paginas": 153,
+  "latex_sin_errores_ni_desbordamientos": true
+}

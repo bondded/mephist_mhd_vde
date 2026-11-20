@@ -1,0 +1,5 @@
+{
+  "stage": "review",
+  "reason": "ValueError: no_final_dark_reference_video_ends_with_emission",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\dcord\\Proyectos\\Python\\mephist-vde-analysis\\vde\\campaign.py\", line 264, in run_campaign\n    windows=validate_review(record,video,frames,policy)\n  File \"C:\\Users\\dcord\\Proyectos\\Python\\mephist-vde-analysis\\vde\\campaign.py\", line 187, in validate_review\n    raise ValueError(record.get('exclusion_reason','dark_background_not_confirmed'))\nValueError: no_final_dark_reference_video_ends_with_emission\n"
+}

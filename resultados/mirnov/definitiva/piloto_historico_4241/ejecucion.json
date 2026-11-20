@@ -1,0 +1,62 @@
+{
+  "shot": 4241,
+  "fase": "piloto_historico",
+  "estado": "completado_C_E4",
+  "etapa": "33",
+  "segundos": 47.17834699997911,
+  "error": "",
+  "fecha_utc": "2026-11-17T22:10:27.299976+00:00",
+  "fingerprint": {
+    "config": {
+      "shot_vacio": 4261.0,
+      "desfase_ms": 1.93,
+      "t_inicio_ms": 7.3,
+      "t_final_ms": 9.5,
+      "frecuencia_modo_Hz": 25080,
+      "lowcut_Hz": 23080,
+      "highcut_Hz": 27080,
+      "max_lag_muestras": 20.0,
+      "nperseg": 128.0,
+      "noverlap": 64.0,
+      "nperseg_fase": 96.0,
+      "aprobado": true
+    },
+    "historical": true,
+    "hashes": {
+      "notebooks/mirnov/analisis_referencia.ipynb": "203eb3c0ff5c063b47b34352bf7cdb9c4de5976dd435b4983438d9e5ee1c7f51",
+      "scripts\\mirnov.py": "1c828e9f8f6cf3ec0f7cad0f7621c4e15ab74914d75060765726654c2e44d3fd",
+      "scripts\\procesamiento_senales.py": "a083790b273b55df2b934bac13dc5019e2ea723b2df19cf083aade6cfb6efe9d",
+      "scripts\\ejecutar_campana_mirnov.py": "0fa526347a95f3b2102615199b0126c7309390e5c7278792513532781e45dee0",
+      "resultados\\mirnov\\definitiva\\aprobacion_parametros.json": "3de38a4b9b1c0d4bf08c547cbae15c5ee9ceab3a2bf607e9148157b677fa9028",
+      "datos/shots/4241MD.nxs": "cce1eec023deec7faccd77720d5c053baa4364b5465a7a7010c6a37eba98dc6e",
+      "datos/shots/4261MD.nxs": "9aba1046169df298c1390a7adc6caa0b6aa34dcdc4df8200e94ddac1be268a35"
+    }
+  },
+  "commit_ejecucion": "5611fbdf329c3af027021ec76ef58612df12be38",
+  "F1_estado": "pendiente_compatibilidad_fisica",
+  "archivos": {
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241.ipynb": "5fdca2ef138a286c6c1fe4e3311e3b390ec62b94b62278fbe45124c91f9ac78c",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\C_senales_y_correlaciones.npz": "f44710aeb0ca12e5fdd80c0b1f7a6620878cdcb55a8f4c6280aad064d8ef4f1e",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\MC02_distribuciones_nulas.npz": "dff79a8d90a018e7b2adc2acc9eedfb0d3f45b5122a1653f12d94bcef9f06e0d",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\parcial_C_MC02.csv": "d52b1be9f84ffbab7317a70445a577d9a77adf12d3535d587fb5ecc2bab629e4",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\resumen_mirnov_4241.csv": "a9bd755e0e05cdcaaa38589b7dd2785629fdbc24906df73040017389390a65e8",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E1_coherencia.csv": "dbabec76febbf81b48e668d461792bbcbd74304ce9b30486104bb41045dddd39",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E1_coherencia.png": "913bf4ee3303209c7bc4abf3074867b2c19694fddd8dca7bbeb4fcd20f5118aa",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E2_distribucion_nula.npz": "615fe55dd23d378fd58adb06912a163ea86d15329c84378ecc739f1778b5a559",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E2_maximo_nulo.png": "be7c987f36586f9796b7bd3c0a920ef430cc090313fe5fc50ded309bb298dac7",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E2_significancia.csv": "3ed8a240d2c2f20b6d70b826b9f8db0e20a01fb0ed42d1e367c02c58590bfb0d",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E3_fase_cruzada.png": "9d025032a2a9ac7d36b0658f5bc41f3ad50a896a08a588544bde06552ea5cc3e",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E3_fase_y_lag.csv": "2ff0d69ac9d6affebb05711908ff2323f96c8ddfc0b74d1963b64f010a8eeb4f",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E4_ajuste_m_nominal.csv": "88260e9c047bf093fb2b28d793c27fe49c1cea46a1027eab1df289d77aeba695",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E4_ajuste_y_confusion.png": "cf4fd464519e03c814537f274661cbc30a5354c673c272f29fa3a04ee061b6e4",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E4_confusion_ilustrativa_clases.csv": "27f95f92650062bca3b9db330d4d0ed5874d411d695f5cd69edcb7087dc319ab",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E4_matriz_alias_exacto_nominal.csv": "e71c527bd73d1ef255bebc35b0ab3e69b03bf813e0d697182204449f8c4ba754",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\coherencia\\E4_nulo_ajuste_modal.csv": "81567b0c2d1f5775eb3bfd25bc7d4fab8241f856490bcab2cc1be7d8eb3e8ce1",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\figuras\\comparacion_modal_1.pdf": "7b1088e376886516a32f72f0e054216e43e613ba23cc488b698afda3aadf9395",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\figuras\\comparacion_modal_1.png": "036b5f7c74c67f0a9c6c0e93f5065b876f0f7ab0da51ab7d4943c8bc048379bc",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\figuras\\C_1.pdf": "9d473f21e032592d3b72aded3ed47f97fa3e91a78f72cb401a76ed05c729bda0",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\figuras\\C_1.png": "9f3f02888ffeaa2474d80d15f725fb282b4aaa04bde947d1dab95f2236ed4c3c",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\figuras\\MC02_1.pdf": "3c8506ac27142139ef75171875cee29e211a7e92b8a60ff9e284a458e2db0f07",
+    "resultados\\mirnov\\definitiva\\piloto_historico_4241\\figuras\\MC02_1.png": "338ba15d53d2c80a42563e1cc899180f39347556dabf1f11ad55c6184552f181"
+  }
+}

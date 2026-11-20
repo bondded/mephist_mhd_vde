@@ -1,0 +1,15 @@
+shot,diagnostic,dataset_path,available,channels,present,structural_status,availability_definition
+4251,visible_emission,spectroscopy/visible_emission,True,[],True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,mirnov,magnetic_probes,True,"[""MP1"", ""MP2"", ""MP4"", ""MP5"", ""MP6"", ""MP7"", ""MP8"", ""MP9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,rogowski,rogowski_coils,True,"[""rog_CS"", ""rog_PF1"", ""rog_PF2"", ""rog_PF3"", ""rog_PF4"", ""rog_PF5"", ""rog_PF6"", ""rog_TF"", ""rog_internal""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,voltage_loops,voltage_loops,True,"[""VL1"", ""VL10"", ""VL11"", ""VL12"", ""VL13"", ""VL14"", ""VL15"", ""VL16"", ""VL17"", ""VL18"", ""VL19"", ""VL2"", ""VL3"", ""VL4"", ""VL5"", ""VL6"", ""VL7"", ""VL8"", ""VL9""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,axuv,AXUV,True,"[""AXUV1""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,diamagnetic_loops,diamagnetic_loops,True,"[""DL1"", ""DL2"", ""DL3""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,langmuir,Langmuir_probes,True,"[""LP1"", ""LP2""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,microwave,microwave,True,"[""mw_forward""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,oceanfx,spectroscopy/Oceanfx,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,sxr1,spectroscopy/sxr1,True,"["".""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,sxr3,spectroscopy/sxr3,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,power_sync,PowSync,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,vacuum,Vacuum,False,[],True,present_other_or_empty_format,nonempty shape-matched time/data; not a calibration or signal-quality assessment
+4251,service_sync,service,True,"[""sync""]",True,usable_time_data,nonempty shape-matched time/data; not a calibration or signal-quality assessment

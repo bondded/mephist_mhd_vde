@@ -1,0 +1,78 @@
+{
+  "configuration": {
+    "roi": {
+      "x0": 110,
+      "y0": 36,
+      "x1": 480,
+      "y1": 1240
+    },
+    "intensity": "mean",
+    "background": "final"
+  },
+  "windows": {
+    "initial": [
+      0,
+      1,
+      2
+    ],
+    "final": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "terminal": [],
+    "note": "Terminal phase not defined"
+  },
+  "residual": {
+    "dark_indices": [
+      0,
+      1,
+      2,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "count": 11,
+    "median": 90.6666692495346,
+    "mean": 124099.09149285337,
+    "std": 342920.820579242,
+    "maximum": 1203327.0044849813,
+    "threshold": 1203327.0044849813,
+    "rule": "L > max(L_dark); no spatial threshold",
+    "criterion": {
+      "method": "dark_max",
+      "scale": 1.0,
+      "threshold": null
+    }
+  },
+  "image_height": 1280,
+  "coordinates": "absolute pixel centers; y downwards; z_opt=(H-1)-y upwards; sigma_y unchanged",
+  "valid_indices": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "shot": 4250,
+  "method": "S2",
+  "video_sha256": "eec9bd1de500690bdf6f97260f4fcf939d6aa374d367ee726f5e256f53b7d4ea"
+}

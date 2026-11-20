@@ -1,0 +1,23 @@
+{
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "mephist_mhd_vde/Scripts/python.exe",
+  "metodologia_commit": "284adde7733d76e56b32fae000e08e192e536c3a",
+  "reference_sha256": "203eb3c0ff5c063b47b34352bf7cdb9c4de5976dd435b4983438d9e5ee1c7f51",
+  "mirnov_sha256": "1c828e9f8f6cf3ec0f7cad0f7621c4e15ab74914d75060765726654c2e44d3fd",
+  "kernel_argv": [
+    "mephist_mhd_vde/Scripts/python.exe",
+    "-m",
+    "ipykernel_launcher",
+    "-f",
+    "{connection_file}"
+  ],
+  "paquetes": {
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.0",
+    "h5py": "3.16.0",
+    "nbclient": "0.11.0",
+    "nbformat": "5.10.4"
+  }
+}

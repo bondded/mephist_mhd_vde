@@ -1,0 +1,21 @@
+{
+  "shot": 4255,
+  "frecuencia_kHz": 29.3405,
+  "fuente_sha256": "9d58864b9beacc582ef0974f85e1b6bf8da6e62af665b0c63a8f81e4b9ed6234",
+  "inicio_utc": "2026-11-19T18:27:36.192416+00:00",
+  "finalizado": true,
+  "etapas": {
+    "mirnov": {
+      "estado": "completado",
+      "razon": ""
+    },
+    "vde": {
+      "estado": "completado",
+      "razon": ""
+    },
+    "corriente": {
+      "estado": "completado",
+      "razon": ""
+    }
+  }
+}

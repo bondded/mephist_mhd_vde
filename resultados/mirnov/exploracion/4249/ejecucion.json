@@ -1,0 +1,58 @@
+{
+  "shot": 4249,
+  "fase": "exploratoria",
+  "estado": "completado_A_B",
+  "etapa": "B",
+  "segundos": 18.05180630000541,
+  "error": "",
+  "fecha_utc": "2026-11-17T21:10:45.589201+00:00",
+  "fingerprint": {
+    "config": {
+      "shot_vacio": 4261.0,
+      "desfase_ms": 1.93,
+      "t_inicio_A_ms": 7.5,
+      "t_final_A_ms": 9.64,
+      "t_inicio_B_ms": 7.5,
+      "t_final_B_ms": 9.64,
+      "busqueda_min_kHz": 20.0,
+      "busqueda_max_kHz": 30.0,
+      "grafico_f_min_kHz": 0.0,
+      "grafico_f_max_kHz": 50.0,
+      "nperseg_espectrograma": 128.0,
+      "acf_margen_y": 1.1
+    },
+    "hashes": {
+      "notebooks/mirnov/analisis_referencia.ipynb": "203eb3c0ff5c063b47b34352bf7cdb9c4de5976dd435b4983438d9e5ee1c7f51",
+      "scripts\\mirnov.py": "1c828e9f8f6cf3ec0f7cad0f7621c4e15ab74914d75060765726654c2e44d3fd",
+      "scripts\\procesamiento_senales.py": "a083790b273b55df2b934bac13dc5019e2ea723b2df19cf083aade6cfb6efe9d",
+      "scripts\\ejecutar_campana_mirnov.py": "cd540e0cfff844512074d28f900e5154c22bf938176af1a9df129f47cbe53de5",
+      "datos/shots/4249MD.nxs": "d106681428974f13b7f836ab9d5d8b56db343d358711d6305b7c56323a328cda",
+      "datos/shots/4261MD.nxs": "9aba1046169df298c1390a7adc6caa0b6aa34dcdc4df8200e94ddac1be268a35"
+    }
+  },
+  "archivos": {
+    "notebooks/mirnov/campana/analisis_4249.ipynb": "d48adbe481fb1e60e6d19bfb909de3095052bf1327bba4cb49be324458617b6e",
+    "resultados\\mirnov\\exploracion\\4249\\A.pdf": "bfcf23b75b892b931f3a683fba8f85b638a3f40fa295bde632059ae3995a2696",
+    "resultados\\mirnov\\exploracion\\4249\\A.png": "0a71b6a69373374c995436211cf2e4ab3397399a50e4d02b5de4ba591fb4e92d",
+    "resultados\\mirnov\\exploracion\\4249\\A_escalas_y_picos.csv": "2eae9edbc51198bd4c98e3994fe7ef03588298303508da42525478c24ab3dc25",
+    "resultados\\mirnov\\exploracion\\4249\\A_MP1_acf.csv": "668d0dd6606c635ce3ea956c3666ff506f0a622b85fcbee8093921cd06d9fa27",
+    "resultados\\mirnov\\exploracion\\4249\\A_MP1_espectro_acf.csv": "97ab5cd15399a14b961a434f1fc4b73e9e0117d3a858e49c7bacafad90893dc0",
+    "resultados\\mirnov\\exploracion\\4249\\A_MP4_acf.csv": "8881e53008f95a1a4e4ef36d83ed98f7dcf0c7f24c5019dcaac866b1aa43a6b7",
+    "resultados\\mirnov\\exploracion\\4249\\A_MP4_espectro_acf.csv": "97f81a6d743c6b4bc5bfd5de0880583fae97aa5f06e5a0cfbce42d4aaa87adaf",
+    "resultados\\mirnov\\exploracion\\4249\\A_MP6_acf.csv": "0ad3f761a2887d911ce910a90e71e68dc5a41e2c4095d0217693f54ed73b5bda",
+    "resultados\\mirnov\\exploracion\\4249\\A_MP6_espectro_acf.csv": "68e5dd42f3c23692630f871d676d90a519388dce472d8a5a928664bd3515a099",
+    "resultados\\mirnov\\exploracion\\4249\\A_MP8_acf.csv": "14c207a6e4ba145df279e68e09df6a9a5cb2cf4668736f15c03f9bce01af0978",
+    "resultados\\mirnov\\exploracion\\4249\\A_MP8_espectro_acf.csv": "a14ff7b8cc411a4c883b7a4629398ee72fb388a5895f466bb085a2511b91b760",
+    "resultados\\mirnov\\exploracion\\4249\\B.pdf": "3a3aa9a9eaf8aa624c6b33d708e9ddaf3a11004c5965fd1c1e3789632bdbad87",
+    "resultados\\mirnov\\exploracion\\4249\\B.png": "24958f140311d46e210f8de0f223509ac44914a60af681eecb8a1a2e24675017",
+    "resultados\\mirnov\\exploracion\\4249\\B_MP1_espectro.csv": "36f5cde1b61ad905781f3e0d40f3d4b1025f537211ee65a08a1ecf36443d367a",
+    "resultados\\mirnov\\exploracion\\4249\\B_MP1_espectrograma.npz": "addbb7cf6be81eff27f8e84d76c6db03686cca9242159ea1a8c5d9def5a5db99",
+    "resultados\\mirnov\\exploracion\\4249\\B_MP4_espectro.csv": "66aa41e774d818f9a189d35c0a2353fddf3159a4e453c1bfe3765130f96111b3",
+    "resultados\\mirnov\\exploracion\\4249\\B_MP4_espectrograma.npz": "8f6a64af7ba3f8485ad0d26e21b3a84be289ee60895578eaa6fac0b26afd3be4",
+    "resultados\\mirnov\\exploracion\\4249\\B_MP6_espectro.csv": "f6872e5a0628fa64ea40a57c95f338d9ba7868cc58d8ec9f345ae48439cad5ea",
+    "resultados\\mirnov\\exploracion\\4249\\B_MP6_espectrograma.npz": "6b11fc57bc917dda850909c48c1841dd0fc8e42ea8ab51071ac2a6e924790016",
+    "resultados\\mirnov\\exploracion\\4249\\B_MP8_espectro.csv": "cc76acce7406eb5dd6ee10ba015b94d9e364be3f2b1b8bf6030988c74f001403",
+    "resultados\\mirnov\\exploracion\\4249\\B_MP8_espectrograma.npz": "18d5a35359aaf501d336051d2fe4b3c0bcde9335e547b7823f62026491fc76e3",
+    "resultados\\mirnov\\exploracion\\4249\\picos_exploratorios.csv": "58b00fe6334dca1a53c12bc687eaa6aaf8897603973269468a37d9c78b5a453c"
+  }
+}

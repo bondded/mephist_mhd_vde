@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "configurations": {
+    "main": {
+      "roi": {
+        "x0": 0,
+        "y0": 36,
+        "x1": 480,
+        "y1": 1240
+      },
+      "intensity": "mean",
+      "background": "final"
+    },
+    "S1": {
+      "roi": {
+        "x0": 0,
+        "y0": 36,
+        "x1": 480,
+        "y1": 1240
+      },
+      "intensity": "max",
+      "background": "final"
+    },
+    "S2": {
+      "roi": {
+        "x0": 110,
+        "y0": 36,
+        "x1": 480,
+        "y1": 1240
+      },
+      "intensity": "mean",
+      "background": "final"
+    },
+    "S3": {
+      "roi": {
+        "x0": 0,
+        "y0": 36,
+        "x1": 480,
+        "y1": 1240
+      },
+      "intensity": "mean",
+      "background": "initial"
+    }
+  },
+  "detection": {
+    "method": "dark_max",
+    "scale": 1.0,
+    "threshold": null
+  },
+  "frame_interval_ms": 0.1,
+  "offset_grid_step_ms": 0.001,
+  "reference_average_width_ms": 0.1,
+  "background_policy": {
+    "initial_candidate": [
+      0,
+      1,
+      2
+    ],
+    "minimum_final_frames": 3,
+    "final_selection": "maximal unambiguously dark suffix reviewed before analysis; ambiguous transition frames excluded",
+    "fallback": "none: record not evaluable if reviewed dark references unavailable"
+  },
+  "terminal_policy": "Only pre-approved original shot windows. No inference for other shots.",
+  "original_shots": [
+    4241,
+    4242,
+    4249,
+    4251
+  ],
+  "annotation_policy": "visual review of every original lower annotation; hash-bound record required; no inference from playback fps",
+  "sensitivity": "S1/S2/S3 change one optical parameter each; all share main t0; no sensitivity offset refit",
+  "quality_flags_only": {
+    "minimum_global_r": 0.9,
+    "minimum_detectable_r": 0.8,
+    "maximum_normalized_rmse": 0.2,
+    "maximum_absolute_peak_gap_ms": 0.2,
+    "saturation_fraction": 0.01,
+    "minimum_detectable_frames": 5,
+    "minimum_dark_frames_for_stability_flag": 5
+  },
+  "diagnostic_name": "emisión visible",
+  "spectral_filter_confirmed": false,
+  "exclusions": "missing/ambiguous diagnostics; unreadable video/NXS; unverified timing/background; incompatible ROI; algorithm errors",
+  "mirnov": "inventory only; clock alignment and magnetic analysis not performed"
+}

@@ -1,0 +1,84 @@
+{
+  "resultado": "OK",
+  "shots_banda_ampliada": [
+    {
+      "shot": 4246,
+      "busqueda_min_kHz": 20,
+      "busqueda_max_kHz": 40,
+      "picos_ACF_kHz": {
+        "MP1": 22.04134690348457,
+        "MP4": 30.20480871958997,
+        "MP6": 30.20480871958997,
+        "MP8": 22.04134690348457
+      }
+    },
+    {
+      "shot": 4248,
+      "busqueda_min_kHz": 20,
+      "busqueda_max_kHz": 40,
+      "picos_ACF_kHz": {
+        "MP1": 22.14782806138703,
+        "MP4": 29.53043741518271,
+        "MP6": 30.76087230748199,
+        "MP8": 30.76087230748199
+      }
+    },
+    {
+      "shot": 4254,
+      "busqueda_min_kHz": 20,
+      "busqueda_max_kHz": 40,
+      "picos_ACF_kHz": {
+        "MP1": 21.76923172741956,
+        "MP4": 20.027693189226,
+        "MP6": 30.476924418387387,
+        "MP8": 24.381539534709912
+      }
+    },
+    {
+      "shot": 4262,
+      "busqueda_min_kHz": 20,
+      "busqueda_max_kHz": 40,
+      "picos_ACF_kHz": {
+        "MP1": 20.19647388310588,
+        "MP4": 20.94449143433202,
+        "MP6": 33.66078980517646,
+        "MP8": 21.692508985558163
+      }
+    },
+    {
+      "shot": 4263,
+      "busqueda_min_kHz": 20,
+      "busqueda_max_kHz": 40,
+      "picos_ACF_kHz": {
+        "MP1": 36.44109576316908,
+        "MP4": 20.15890403919992,
+        "MP6": 34.89041083707678,
+        "MP8": 24.81095881747682
+      }
+    },
+    {
+      "shot": 4266,
+      "busqueda_min_kHz": 20,
+      "busqueda_max_kHz": 40,
+      "picos_ACF_kHz": {
+        "MP1": 34.86964212970543,
+        "MP4": 22.74107095415572,
+        "MP6": 34.111606431233575,
+        "MP8": 25.01517804957129
+      }
+    }
+  ],
+  "comparacion_con_revision_previa": {
+    "curvas_A_iguales": 48,
+    "FFT_B_iguales": 24,
+    "espectrogramas_B_iguales": 24,
+    "notebooks_ajenos_identicos": 15
+  },
+  "originales_preservados": 110,
+  "graficos_kHz": [
+    0,
+    50
+  ],
+  "etapas_definitivas_ejecutadas": 0,
+  "archivo_comparacion": "resultados\\mirnov\\archivos\\exploracion_7p5_tpico2_busqueda20_30_grafico50_20261117.zip"
+}

@@ -1,0 +1,244 @@
+{
+  "source_sha256": {
+    "resultados/vde/multishot/4241/main/observables.csv": "e4fab08ab4efdb78b0362a1fe86d471b4531942f17983338fb1287079494a57a",
+    "resultados/vde/multishot/4241/main/metadata.json": "fe5d4a90d6697655b0e209468658f1229697f9ac97bfd025fe9ca177751fee26",
+    "resultados/vde/multishot/4241/S1/observables.csv": "38e26dc31757b1ac87dbca074aba3329449145550c0a6d92cdc9d6dc1f734996",
+    "resultados/vde/multishot/4241/S1/metadata.json": "d86d59a859c5f8c20412ba170ff7c53149c1f35a8247746d8fc2dfb8ccaa0eea",
+    "resultados/vde/multishot/4241/S2/observables.csv": "e25179e86d5cdd09ffffe00e7ec8304d6e97050050bec10f6b1ed6228a5d3b68",
+    "resultados/vde/multishot/4241/S2/metadata.json": "60f2dbbf05a7838b090af0062425d0c4a94c4410e878d79d96b2fa308b642d6d",
+    "resultados/vde/multishot/4241/S3/observables.csv": "b4bf620d4f3a7d46938b68ecf2f117c8f6cafa400071773f615a1344b80a431a",
+    "resultados/vde/multishot/4241/S3/metadata.json": "8ec1b0c090017f474a816215fd36fcddc4428c6e4a19cbefef3814ef908f7b68",
+    "resultados/vde/multishot/4242/main/observables.csv": "5d915270a9e8f517a766ed8abff310f66cf7dc76c94b090cdd4955f7d4510b3b",
+    "resultados/vde/multishot/4242/main/metadata.json": "1f0039905f213dbba67177d667befe03a51d83e5aaaef9be9d1e2d0fcc88f891",
+    "resultados/vde/multishot/4242/S1/observables.csv": "9af271c644de375ec0e08a07f471a71213dc78f73e9b63c87c355e1fc4eaf0fb",
+    "resultados/vde/multishot/4242/S1/metadata.json": "09f9159d2e5553ef43e85f7ba171c7e88c62f1f701f5640b4b46cb88297fea59",
+    "resultados/vde/multishot/4242/S2/observables.csv": "b4f5d953052d5d53694b08a8857afc101e6eedb3971bea281f981ce200857275",
+    "resultados/vde/multishot/4242/S2/metadata.json": "3fb95527c0b25fe197a32cf03b38bd12c0822a9fd4861f70bc87f744626f184f",
+    "resultados/vde/multishot/4242/S3/observables.csv": "08859a9f548bb0cb8d9cab72cc71bc063f6cd88a0a1ed2a84c88b2e982501c9d",
+    "resultados/vde/multishot/4242/S3/metadata.json": "23d4f69624afb5bafe43324ba352efd1cd7f57234366fa39672db7d4da3de233",
+    "resultados/vde/multishot/4249/main/observables.csv": "adab7dce94ec03d885cc0240cb4937bf1e900277f9f495cc46e4c8c9f2159ba0",
+    "resultados/vde/multishot/4249/main/metadata.json": "a40c5a223e05a87ce53413aa81dfc753d3a24d39aa44cd56dd8511541487f310",
+    "resultados/vde/multishot/4249/S1/observables.csv": "1f18c3b311d46752c5020525b4075ee5fe36f13703ba76958cf6c2f256260e0f",
+    "resultados/vde/multishot/4249/S1/metadata.json": "31c97188978ebab6fe6bc64ec57a5829d12178a17586d61ee9915a1056cc3c00",
+    "resultados/vde/multishot/4249/S2/observables.csv": "6e7c1d2a95407904a4d3a04bb0f0a00e2408b42cb958f87ab1bc819e8c90d92c",
+    "resultados/vde/multishot/4249/S2/metadata.json": "313b2b7abafe24ee412a501e0aa3e07cff6f8155477727910a99d9ff27ee8ea4",
+    "resultados/vde/multishot/4249/S3/observables.csv": "f78d70226bc98f2147c2fd09c522401caaa676395ca8cf2c0b77b8068fbd3a34",
+    "resultados/vde/multishot/4249/S3/metadata.json": "eb263d96a4e492c3a6cc90f7e52979a1e6ba708f46c69bf9136f7c9e88faa167",
+    "resultados/vde/multishot/4251/main/observables.csv": "725178622a1bb10467f6199b202e001ae422c7d60d6ecbc5cf7212f4a3669858",
+    "resultados/vde/multishot/4251/main/metadata.json": "2140da8ef8617ee12f79707d34e3b3c91bb6348292650de0d233d0a9e6ee512e",
+    "resultados/vde/multishot/4251/S1/observables.csv": "40a26bac7a0369252f2903308f51802c219a5464dbf0a9c38559c61567ba8a42",
+    "resultados/vde/multishot/4251/S1/metadata.json": "121d0dc5801668a1fdb7a5407c06cd6917ff80a3553a73128dad852ff657bb6b",
+    "resultados/vde/multishot/4251/S2/observables.csv": "eb767a01954387d92216171685ec3d6a509873a4750caa50ea0b9d3ad91e3655",
+    "resultados/vde/multishot/4251/S2/metadata.json": "c5f7900f0c42ca348649b748090534292990978eb9eb1c0c67432742be54031b",
+    "resultados/vde/multishot/4251/S3/observables.csv": "2b88e47134a8458ba70e181a3bc7171d2bdebc84c8bbd994ed95f1a5577b854b",
+    "resultados/vde/multishot/4251/S3/metadata.json": "1f7529f5000baeb86f2a3843181551ffb9f75b87ecf04a60a7dfb42c891b95ee"
+  },
+  "configurations": {
+    "main": {
+      "roi": {
+        "x0": 0,
+        "y0": 36,
+        "x1": 480,
+        "y1": 1240
+      },
+      "intensity": "mean",
+      "background": "final"
+    },
+    "S1": {
+      "roi": {
+        "x0": 0,
+        "y0": 36,
+        "x1": 480,
+        "y1": 1240
+      },
+      "intensity": "max",
+      "background": "final"
+    },
+    "S2": {
+      "roi": {
+        "x0": 110,
+        "y0": 36,
+        "x1": 480,
+        "y1": 1240
+      },
+      "intensity": "mean",
+      "background": "final"
+    },
+    "S3": {
+      "roi": {
+        "x0": 0,
+        "y0": 36,
+        "x1": 480,
+        "y1": 1240
+      },
+      "intensity": "mean",
+      "background": "initial"
+    }
+  },
+  "windows": [
+    {
+      "shot": 4241,
+      "initial": [
+        0,
+        1,
+        2
+      ],
+      "final": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "terminal": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "shot": 4242,
+      "initial": [
+        0,
+        1,
+        2
+      ],
+      "final": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "terminal": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "shot": 4249,
+      "initial": [
+        0,
+        1,
+        2
+      ],
+      "final": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "terminal": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "shot": 4251,
+      "initial": [
+        0,
+        1,
+        2
+      ],
+      "final": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "terminal": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    }
+  ],
+  "bias": "mean(z_opt_alternative - z_opt_main)",
+  "metrics_mask": "pairwise common detection and finite centroids; terminal subset when scope=terminal",
+  "terminal_endpoints": "first and last terminal indices detected by all four configurations",
+  "units": "optical pixels; not statistical uncertainties"
+}

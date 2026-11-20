@@ -1,0 +1,26 @@
+# Datos experimentales y evidencias visuales locales
+/datos/*
+!/datos/README.md
+/resultados/vde/campaign/review/
+/resultados/vde/synchronization/*annotation*.png
+/resultados/verificacion_notebooks/
+/resultados/vde/por_video/**/background.npy
+/resultados/campana/**/background.npy
+/out/
+/docs/
+/exploración/
+
+# Entornos y cachés
+/mephist_mhd_vde/
+/.venv/
+/.uv-cache/
+/.cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# Archivos temporales
+*.tmp
+*.log

@@ -1,0 +1,29 @@
+{
+  "gamma_Ip_n": 4,
+  "spearman_rho": 0.39999999999999997,
+  "spearman_p_descriptivo": 0.75,
+  "spearman_metodo": "Permutación exacta bilateral de las tasas entre descargas",
+  "descargas": 26,
+  "frecuencias_n": 19,
+  "frecuencia_media_kHz": 28.413276315789474,
+  "frecuencia_mediana_kHz": 29.3405,
+  "frecuencia_min_kHz": 18.7645,
+  "frecuencia_max_kHz": 34.89,
+  "gamma_evaluable": 4,
+  "estados_mirnov": {
+    "completado": 18,
+    "omitido": 7,
+    "parcial": 1
+  },
+  "estados_vde": {
+    "completado": 20,
+    "omitido": 4,
+    "no_evaluable": 2
+  },
+  "Ip_n": 24,
+  "Ip_max_global_kA": 5.4498426637648745,
+  "Ip_max_shot": 4246,
+  "Ip_media_maximos_kA": 2.854081093477179,
+  "gamma_positivas": 4,
+  "gamma_negativas": 0
+}

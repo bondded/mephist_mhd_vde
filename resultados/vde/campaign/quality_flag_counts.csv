@@ -1,0 +1,6 @@
+indicator,n_shots
+different_intensity_peak_times,15
+digital_clipping_B,13
+low_global_correlation,1
+low_or_undefined_detectable_correlation,5
+normalized_shape_mismatch,5

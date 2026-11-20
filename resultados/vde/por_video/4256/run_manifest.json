@@ -1,0 +1,22 @@
+{
+  "policy_sha256": "f0a187e17eb663d0aac6375ea0227fa52e2c0fafad2190a2dc9984ff61d949d7",
+  "review_sha256": "30ebef10ef3ce6ca21e359f2b67afdb29f3f7c04f14db78a18f3004ffec778b1",
+  "core_module_sha256": {
+    "C:\\Users\\dcord\\Proyectos\\Python\\mephist_mhd_vde\\vde\\video.py": "a8dcb9d1a91ca149f09b8bb13a4f00c211d2aed2665caf7d2c29ee0848e97628",
+    "C:\\Users\\dcord\\Proyectos\\Python\\mephist_mhd_vde\\vde\\preprocessing.py": "41eb54b8a6920f27812adf36bd302b1d1064079b9918c772bd38c89ac74ce17a",
+    "C:\\Users\\dcord\\Proyectos\\Python\\mephist_mhd_vde\\vde\\centroid.py": "114e77c34fbc5d19512e83eec13a97facd0467053ad0934837905d01ed797c16",
+    "C:\\Users\\dcord\\Proyectos\\Python\\mephist_mhd_vde\\vde\\multishot.py": "ffcc428c6ecbcfc51fffa1ff947f8fff17982aca4107562c85913295334624b8",
+    "C:\\Users\\dcord\\Proyectos\\Python\\mephist_mhd_vde\\vde\\position_intensity.py": "b78802c37670e1420f6557d6ea2cca6a3bf1619d4f157615ddd6281fb5bd21d5",
+    "C:\\Users\\dcord\\Proyectos\\Python\\mephist_mhd_vde\\vde\\synchronization.py": "3b978428e838c449747b05a1c740485082598ef54a9630f2bbf6bf0b10cbd8af"
+  },
+  "diagnostic_name": "emisión visible",
+  "filter_confirmed": false,
+  "selected_shots": [
+    4256
+  ],
+  "orchestration_source_sha256": {
+    "campaign.py": "12ca5a36b32068120b7c32ac26be2a4ccb44a04ff00971877e87ef07d533dd5c",
+    "campaign_report.py": "a79a4123d21f5acdd65c5315f3ffbf980dcc0a451de5bae92516c9535620f2a7",
+    "campaign_validation.py": "27fd415c51882c197cd3147501d9559649c606ea3c6779ff8bf3984e32e42103"
+  }
+}

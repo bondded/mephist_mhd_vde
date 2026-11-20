@@ -1,0 +1,289 @@
+            MEPHIST-0: campaña combinada Mirnov y VDE
+
+                        Análisis reproducible de las descargas 4241–4266
+
+                                      19 de noviembre de 2026
+
+
+
+Índice
+
+1. Fuentes y método                                                                                      2
+  1.1. Corriente y tasa óptica . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    2
+
+2. Resultados globales                                                                                    2
+  2.1. Cruce de significancias . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    2
+  2.2. Corriente máxima y tasa óptica . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       3
+
+3. Limitaciones y trabajo pendiente                                                                      5
+
+4. Resumen por descarga                                                                                  5
+
+A1.Descarga 4241                                                                                         7
+
+A2.Descarga 4242                                                                                         15
+
+A3.Descarga 4243                                                                                         23
+
+A4.Descarga 4244                                                                                         30
+
+A5.Descarga 4245                                                                                         37
+
+A6.Descarga 4246                                                                                         44
+
+A7.Descarga 4247                                                                                         51
+
+A8.Descarga 4248                                                                                         56
+
+A9.Descarga 4249                                                                                         59
+
+  Descarga 4250
+A10.                                                                                                     67
+
+  Descarga 4251
+A11.                                                                                                     70
+
+  Descarga 4252
+A12.                                                                                                     79
+
+  Descarga 4253
+A13.                                                                                                     86
+
+
+                                                    1
+  Descarga 4254
+A14.                   93
+
+  Descarga 4255
+A15.                  100
+
+  Descarga 4256
+A16.                  107
+
+  Descarga 4257
+A17.                  114
+
+  Descarga 4258
+A18.                  117
+
+  Descarga 4259
+A19.                  118
+
+  Descarga 4260
+A20.                  119
+
+  Descarga 4261
+A21.                  120
+
+  Descarga 4262
+A22.                  121
+
+  Descarga 4263
+A23.                  128
+
+  Descarga 4264
+A24.                  135
+
+  Descarga 4265
+A25.                  138
+
+  Descarga 4266
+A26.                  146
+
+
+
+
+                  2
+1.     Fuentes y método
+
+Las frecuencias proceden de la tabla transcrita por el investigador en el chat. Se conserva PROM EST
+sin recalcular, con banda de filtro de ±2 kHz. STD es dispersión descriptiva de candidatos entre bobinas,
+no incertidumbre instrumental. Se conservan las ventanas Mirnov registradas, las cuatro señales, los
+filtros y las semillas de referencia. Las celdas de cada notebook ejecutan primero Mirnov y después
+VDE; una omisión o fallo Mirnov no impide evaluar la disponibilidad óptica. Se omite Mirnov sin
+PROM EST; se omite VDE sin vídeo. Vídeo disponible no garantiza evaluabilidad: se mantienen las
+revisiones de fondo, emisión visible y fase terminal. Se reutilizan observables ópticos aprobados en las
+cuatro descargas históricas, como hace el ejecutor VDE validado; se verifican entradas y revisiones.
+MC02 usa 10000 subrogados, semilla 4241 y corrección Bonferroni para los tres pares frente a MP6,
+con α = 0,05. Se considera validación de correlación si al menos un par supera ese control. E2 usa 1999
+subrogados y semilla 20261114; se informa la prueba ómnibus y los p corregidos por par en banda. La
+coherencia significativa por descarga se define mediante la prueba ómnibus. E4 usa 500 simulaciones y
+semilla 20261115, y conserva la interpretación de clases modales nominales. F1 sigue pendiente. Menos
+de tres segmentos independientes deja E1–E4 pendientes, sin ampliar ventanas. Los p son condicionales
+a la selección manual; no están corregidos por escoger frecuencias candidatas ni por múltiples descargas
+de toda la campaña.
+
+
+1.1.   Corriente y tasa óptica
+
+La corriente usa el lector Rogowski existente y la corrección de mínimo del método de referencia,
+anulando muestras hasta ese mínimo. Se exportan curva y máximo en kA. Para VDE se ajusta
+ln zopt (t) = a + γ(t − t0 ) mediante mínimos cuadrados en la ventana terminal revisada, con al me-
+nos cuatro centroides válidos y positivos. γ tiene unidades ms−1 . El origen es el de zopt de la imagen;
+no se resta un equilibrio ni se introduce una calibración física. Un valor negativo indica decaimiento
+del observable. La tasa depende del origen espacial y de la proyección; R2 describe ajuste log-lineal,
+no validez física. No se amplían ventanas ni se fabrican tasas para casos no evaluables. La correlación
+de Spearman entre esta tasa y corriente máxima es exploratoria; no prueba causalidad y no incluye
+controles vacíos.
+
+
+2.     Resultados globales
+
+Se analizaron 26 descargas. Hay 19 frecuencias seleccionadas, entre 18.765 y 34.89 kHz; media 28.413
+kHz y mediana 29.34 kHz.
+MIRNOV: completado: 18, omitido: 7, parcial: 1.
+VDE: completado: 20, omitido: 4, no_evaluable: 2.
+Correlación MC02 (Bonferroni): 10/19 evaluables significativas (52.6 %); 9 no significativas; 7 omitidas
+o no evaluables.
+Coherencia E2 (ómnibus): 12/18 evaluables significativas (66.7 %); 6 no significativas; 8 omitidas o no
+evaluables.
+
+
+2.1.   Cruce de significancias
+
+ Categoría               Número     Evaluables en ambas     Proporción
+ Ambas significativas           8                      18        0.4444
+ Solo correlación               2                      18        0.1111
+ Solo coherencia                4                      18        0.2222
+ Ninguna significativa          4                      18        0.2222
+
+
+                                                   3
+2.2.   Corriente máxima y tasa óptica
+
+La corriente máxima más alta entre las 24 descargas de plasma con corriente evaluable es 5.4498 kA en
+4246. La media de sus máximos es 2.8541 kA. Los vacíos 4260 y 4261 no se incluyen en estos estadísticos
+de plasma.
+Hay 4 tasas ópticas evaluables. Cruce con corriente: n=4, Spearman ρ = 0,4, p = 0,75 (exploratorio,
+sin interpretación causal). Permutación exacta bilateral de las tasas entre descargas.
+Solo cuatro descargas disponen de ventana terminal revisada. Este cruce reducido no proporciona
+evidencia de una asociación estadística entre tasa óptica y corriente máxima; tampoco permite descartar
+una relación física.
+De los ajustes evaluables, 4 tienen gamma positiva y 0 negativa. Estos signos describen aumento o
+disminución del centroide en la coordenada óptica elegida, no presencia o ausencia de una inestabilidad
+física.
+
+
+
+
+                   Figura 1: Distribución de frecuencias y dispersión de candidatos
+
+
+
+
+                                                  4
+     Figura 2: Corriente de plasma
+
+
+
+
+Figura 3: Tasa óptica y corriente máxima
+
+
+
+
+                   5
+                          Figura 4: Proporciones de significancia y evaluabilidad
+
+
+3.      Limitaciones y trabajo pendiente
+
+     1. Se necesita un algoritmo automático de candidatos de frecuencia con MP6 como referencia. La
+        propuesta del investigador es tomar un máximo en MP6 y calcular su distancia a los máximos
+        de las demás bobinas; entre los candidatos significativos, elegir el que presente menor distancia
+        media. Esta regla queda como trabajo futuro: no se implementa ni se atribuye significancia esta-
+        dística a un máximo ACF solo por su altura. Antes de usarla deben fijarse criterio de significancia,
+        emparejamiento, tolerancias y validación.
+
+     2. Estos resultados no permiten determinar la presencia de islas magnéticas. Una clase modal nomi-
+        nal con cuatro bobinas no constituye una reconstrucción topológica. La coherencia no demuestra
+        causalidad ni actividad física de plasma por sí sola.
+
+     3. La detección óptica de VDE no mide su tasa de crecimiento física real: depende de la ubicación de
+        la cámara, la proyección y la calibración de píxeles. La tasa exponencial presentada corresponde
+        al observable óptico definido, depende del origen de coordenadas y no identifica un eje magnético
+        ni una tasa de inestabilidad calibrada.
+
+Otras limitaciones: selección manual posterior a inspección, ventanas cortas, dependencia temporal
+entre muestras, fondos y anotaciones revisados, saturación, compresión del vídeo, respuesta espectral
+no confirmada y sincronización por forma sin disparo independiente. Las omisiones no se cuentan
+como resultados negativos. Las proporciones tienen diferentes denominadores cuando MC02 y E2 no
+son ambos evaluables.
+
+
+4.      Resumen por descarga
+
+                           Shot   f [kHz]   Ip máx [kA]    γ [ms−1 ]   MC02     E2
+                           4241   25.706         5.2729     0.79414       No     Sí
+                           4242   24.007         5.3024     0.80662        Sí   No
+                           4243    26.14         5.3075           –        Sí   No
+                           4244   21.448         4.9994           –       No    No
+                           4245   29.867         5.0902           –        Sí    Sí
+                           4246   30.409         5.4498           –        Sí    Sí
+                           4247   28.932         5.1663           –       No     Sí
+                           4248   18.765        0.14033           –       No      –
+                           4249   30.788         4.4414     0.70701        Sí    Sí
+
+
+                                                      6
+Shot   f [kHz]   Ip máx [kA]   γ [ms−1 ]   MC02    E2
+4250        –         2.6581          –        –     –
+4251   26.184         5.3001    0.53536       Sí    Sí
+4252       29         5.2232          –      No     Sí
+4253   34.843        0.14997          –      No    No
+4254   30.259          4.397          –      No    No
+4255    29.34         4.7445          –      No     Sí
+4256   20.587        0.13479          –       Sí    Sí
+4257        –        0.13593          –        –     –
+4258        –        0.12979          –        –     –
+4259        –         3.7882          –        –     –
+4260        –         0.1345          –        –     –
+4261        –        0.13942          –        –     –
+4262   33.287        0.13371          –       Sí    Sí
+4263    34.89        0.13691          –       Sí    Sí
+4264        –         0.1298          –        –     –
+4265   30.907        0.13366          –      No    No
+4266   34.491        0.13203          –       Sí    Sí
+
+
+
+
+                         7
+A1.       Descarga 4241
+
+Frecuencia central: 25.70575 kHz; banda 23.70575–27.70575 kHz; ventana 7.5–9.62 ms; 360 muestras.
+Corriente máxima: 5.2729 kA; tasa óptica γ = 0,79414 ms−1 ; Rlog
+                                                             2
+                                                                 z = 0,95197.
+mirnov: completado.
+vde: completado.
+corriente: completado.
+Gamma: evaluado.
+
+
+Monte Carlo: contrastes por par frente a MP6
+
+ Bobina     r_obs      p_value    p_bonferroni      Significativo
+ MP1       0.40082     0.09999            0.29997            False
+ MP4        0.6519    0.016998           0.050995            False
+ MP8       0.40431    0.023098           0.069293            False
+Coherencia E2: pomnibus = 0,0235. E4 nominal: p = 0,011.
+ Par          MSC en bin       p local    p FWER banda
+ MP1–MP6             0.84299    0.024               0.0235
+ MP4–MP6             0.61493   0.1585               0.5155
+ MP8–MP6             0.80074   0.0075               0.1135
+
+
+
+
+                     Figura 5: Descarga 4241. Autocorrelación y espectro. Celda 5.
+
+
+                                                      8
+Figura 6: Descarga 4241. Espectros y espectrogramas. Celda 7.
+
+
+
+
+                             9
+

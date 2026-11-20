@@ -1,0 +1,1 @@
+Frecuencias transcritas de la tabla pegada por el investigador en el chat (2026-11-19). El Excel estaba bloqueado y no se leyó. PROM EST se conserva sin recalcular. Los valores #DIV/0! se registran como ausentes. STD describe dispersión entre candidatos de bobinas, no incertidumbre instrumental.

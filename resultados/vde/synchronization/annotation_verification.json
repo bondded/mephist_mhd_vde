@@ -1,0 +1,62 @@
+[
+  {
+    "shot": 4241,
+    "confirmed": true,
+    "frame_interval_ms": 0.1,
+    "frequency_hz": 10000,
+    "checked_frame_count": 51,
+    "video_sha256": "240f35467a52855d08ab770dbfff02bedae9bbe9e3f856b67d95cec6fbfd66f2",
+    "evidence_file": "resultados/vde/synchronization/4241_all_annotations.png",
+    "evidence_sha256": "b39a572f82280e93a484bd6371a5e7bcee4d5e9564ba527755ec8b88ccd02e36",
+    "verification_method": "visual inspection of all 51 original annotation crops in this session; no OCR",
+    "observed_start_ms": 0.0,
+    "observed_last_ms": 5.0,
+    "constant_annotation_denominator_ms": 5.1,
+    "note": "51 labeled instants from 0 to 5.0 ms; the displayed 5.1 ms denominator is not the last frame timestamp"
+  },
+  {
+    "shot": 4242,
+    "confirmed": true,
+    "frame_interval_ms": 0.1,
+    "frequency_hz": 10000,
+    "checked_frame_count": 51,
+    "video_sha256": "a65f4048f3dbba17a59dd2e07649777053d2a1e4d3166ab7a9e387116c315018",
+    "evidence_file": "resultados/vde/synchronization/4242_all_annotations.png",
+    "evidence_sha256": "eff18df9f8bc1b790415fc5daaf3974bde283a79367900ccff339a81c1b4cbd8",
+    "verification_method": "visual inspection of all 51 original annotation crops in this session; no OCR",
+    "observed_start_ms": 0.0,
+    "observed_last_ms": 5.0,
+    "constant_annotation_denominator_ms": 5.1,
+    "note": "51 labeled instants from 0 to 5.0 ms; the displayed 5.1 ms denominator is not the last frame timestamp"
+  },
+  {
+    "shot": 4249,
+    "confirmed": true,
+    "frame_interval_ms": 0.1,
+    "frequency_hz": 10000,
+    "checked_frame_count": 51,
+    "video_sha256": "8bad3b8d5ba92293a18052e86f47fc132eb4816a37ceacb127ade3d4d1b9dd64",
+    "evidence_file": "resultados/vde/synchronization/4249_all_annotations.png",
+    "evidence_sha256": "e46802ce6f1e4392e3b4d1523ccbbac1254ba8005d2109932ddb4b0ede1698e3",
+    "verification_method": "visual inspection of all 51 original annotation crops in this session; no OCR",
+    "observed_start_ms": 0.0,
+    "observed_last_ms": 5.0,
+    "constant_annotation_denominator_ms": 5.1,
+    "note": "51 labeled instants from 0 to 5.0 ms; the displayed 5.1 ms denominator is not the last frame timestamp"
+  },
+  {
+    "shot": 4251,
+    "confirmed": true,
+    "frame_interval_ms": 0.1,
+    "frequency_hz": 10000,
+    "checked_frame_count": 51,
+    "video_sha256": "10f471405141f43a312222708c23f45bc38e46148a4f4ac074b4e4809cd73f39",
+    "evidence_file": "resultados/vde/synchronization/4251_all_annotations.png",
+    "evidence_sha256": "3e8b5b3c452069a8fa83d5358a85a272c41fda3cf1bbedaa8d9d3c84b019eb72",
+    "verification_method": "visual inspection of all 51 original annotation crops in this session; no OCR",
+    "observed_start_ms": 0.0,
+    "observed_last_ms": 5.0,
+    "constant_annotation_denominator_ms": 5.1,
+    "note": "51 labeled instants from 0 to 5.0 ms; the displayed 5.1 ms denominator is not the last frame timestamp"
+  }
+]

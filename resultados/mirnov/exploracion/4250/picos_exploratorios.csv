@@ -1,0 +1,14 @@
+shot,bobina,rango,frecuencia_kHz,amplitud_V,interpretacion
+4250,MP1,1,26.435927742753226,0.7277199686859683,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP1,2,22.3688619361758,0.5981388119441043,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP1,3,24.402394839464517,0.570583322097295,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP1,4,28.46946064604193,0.4208751787771831,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP4,1,25.419161291108868,0.0290330318678092,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP4,2,20.33532903288709,0.0199360530021773,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP6,1,23.385628387820155,0.2199070125820891,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP6,2,26.435927742753226,0.1768114967965143,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP6,3,20.33532903288709,0.1399388490808436,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP6,4,28.46946064604193,0.105401391261513,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP8,1,21.352095484531446,0.1271630586046316,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP8,2,27.452694194397576,0.0781950984307734,máximo local descriptivo en espectro de ventana configurada; no significancia
+4250,MP8,3,29.486227097686285,0.0420572445942558,máximo local descriptivo en espectro de ventana configurada; no significancia
